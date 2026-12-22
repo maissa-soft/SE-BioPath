@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{\rev{Ablations of the per-cohort SE-BioPath on the 12 cohorts (Harrell's C, mean over folds). Upper block: architecture components; lower block: modality subsets.}}
+\label{tab:ablation}
+\footnotesize\color{revorange}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccccccc|c}
+\toprule
+Variant & BRCA & UCEC & CESC & OV & HNSC & LUSC & SKCM & BLCA & LUAD & STAD & LIHC & COADREAD & Mean\\
+\midrule
+Full per-cohort model & 0.738 & 0.716 & 0.641 & 0.534 & 0.636 & 0.583 & 0.683 & 0.646 & 0.686 & \textbf{0.641} & 0.650 & 0.734 & 0.657\\
+w/o rank loss & 0.736 & 0.686 & 0.614 & 0.542 & 0.648 & 0.578 & 0.683 & 0.644 & 0.677 & 0.634 & 0.651 & 0.725 & 0.651\\
+w/o SE gate (concatenation) & 0.724 & 0.737 & 0.690 & 0.581 & 0.636 & \textbf{0.596} & 0.678 & 0.640 & 0.684 & 0.634 & \textbf{0.675} & \textbf{0.739} & 0.668\\
+Random pathways & \textbf{0.749} & 0.714 & 0.615 & 0.525 & 0.627 & 0.566 & 0.681 & 0.642 & 0.677 & 0.614 & 0.642 & 0.719 & 0.648\\
+Single token per modality & 0.717 & 0.744 & 0.680 & \textbf{0.616} & 0.641 & 0.566 & 0.679 & 0.642 & \textbf{0.691} & 0.602 & 0.638 & 0.719 & 0.661\\
+Transformer $\to$ per-token MLP & 0.707 & 0.744 & 0.651 & 0.553 & 0.641 & 0.570 & 0.684 & 0.635 & 0.679 & 0.629 & 0.661 & 0.735 & 0.657\\
++ clinical skip & 0.725 & 0.716 & 0.590 & 0.550 & 0.631 & 0.560 & 0.666 & 0.653 & 0.665 & 0.628 & 0.627 & 0.729 & 0.645\\
+\midrule
+Clinical only & 0.742 & \textbf{0.748} & 0.590 & 0.484 & 0.620 & 0.566 & 0.633 & \textbf{0.657} & 0.659 & 0.636 & 0.603 & 0.712 & 0.637\\
+Expression only & 0.631 & 0.652 & \textbf{0.703} & 0.554 & 0.573 & 0.557 & 0.640 & 0.565 & 0.624 & 0.548 & 0.658 & 0.581 & 0.607\\
+Alterations only & 0.547 & 0.663 & 0.498 & 0.467 & 0.538 & 0.541 & 0.487 & 0.581 & 0.559 & 0.503 & 0.600 & 0.491 & 0.540\\
+Expression + clinical & 0.725 & 0.744 & 0.660 & 0.609 & \textbf{0.650} & 0.559 & \textbf{0.687} & 0.633 & 0.680 & 0.638 & 0.673 & 0.725 & 0.665\\
+Alterations + clinical & 0.720 & 0.734 & 0.540 & 0.556 & 0.621 & 0.562 & 0.647 & 0.618 & 0.653 & 0.610 & 0.626 & 0.718 & 0.634\\
+Expression + alterations & 0.596 & 0.664 & 0.663 & 0.490 & 0.587 & 0.542 & 0.617 & 0.581 & 0.620 & 0.532 & 0.643 & 0.610 & 0.596\\
+\bottomrule
+\end{tabular}}
+\end{table*}

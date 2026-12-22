@@ -1,0 +1,146 @@
+{
+ "BRCA": {
+  "selected": [
+   "clin_rep",
+   "clin_rep",
+   "clin_rep",
+   "clin_rep_expr",
+   "clin_alt"
+  ],
+  "C_sel": 0.7504383633732563,
+  "C_pooledset": 0.7553131536505451,
+  "C_full": 0.7591571642415202
+ },
+ "UCEC": {
+  "selected": [
+   "clin_rep",
+   "clin_rep",
+   "clin_rep_alt",
+   "clin_rep_alt",
+   "clin_rep_alt"
+  ],
+  "C_sel": 0.7740437637065444,
+  "C_pooledset": 0.7792027258557435,
+  "C_full": 0.7731990756086431
+ },
+ "CESC": {
+  "selected": [
+   "full",
+   "full",
+   "clin_rep_expr",
+   "clin_expr_alt",
+   "full"
+  ],
+  "C_sel": 0.6733033167371166,
+  "C_pooledset": 0.67850166183244,
+  "C_full": 0.6952572026444909
+ },
+ "OV": {
+  "selected": [
+   "clin_alt",
+   "clin_rep",
+   "clin_alt",
+   "clin_rep_expr",
+   "clin_rep"
+  ],
+  "C_sel": 0.6138841843844478,
+  "C_pooledset": 0.6130748772249555,
+  "C_full": 0.6324650295145874
+ },
+ "HNSC": {
+  "selected": [
+   "clin_rep_expr",
+   "clin_rep_expr",
+   "clin_rep_expr",
+   "clin_rep_expr",
+   "clin_rep_expr"
+  ],
+  "C_sel": 0.6974367730335197,
+  "C_pooledset": 0.6974367730335197,
+  "C_full": 0.6790153147664013
+ },
+ "LUSC": {
+  "selected": [
+   "clin_rep",
+   "clin_rep_expr",
+   "clin_rep",
+   "full",
+   "clin_rep"
+  ],
+  "C_sel": 0.6018404859462396,
+  "C_pooledset": 0.6201334891343478,
+  "C_full": 0.6173905727506384
+ },
+ "SKCM": {
+  "selected": [
+   "clin_expr",
+   "clin_expr",
+   "clin_expr",
+   "clin_expr",
+   "clin_expr"
+  ],
+  "C_sel": 0.6825084296371833,
+  "C_pooledset": 0.6771459450131665,
+  "C_full": 0.6524489293626712
+ },
+ "BLCA": {
+  "selected": [
+   "clin_rep_expr",
+   "clin_rep_expr",
+   "clin_rep_expr",
+   "clin_expr",
+   "clin_rep_expr"
+  ],
+  "C_sel": 0.7005525481903787,
+  "C_pooledset": 0.7079096506238818,
+  "C_full": 0.6935638638797391
+ },
+ "LUAD": {
+  "selected": [
+   "clin_expr",
+   "full",
+   "full",
+   "full",
+   "clin_rep_expr"
+  ],
+  "C_sel": 0.6822720647466531,
+  "C_pooledset": 0.7000505624767044,
+  "C_full": 0.6939854314345717
+ },
+ "STAD": {
+  "selected": [
+   "clin_rep",
+   "clin_rep_alt",
+   "clin_rep_alt",
+   "clin_rep_alt",
+   "clin_rep_alt"
+  ],
+  "C_sel": 0.658350327055518,
+  "C_pooledset": 0.6613344055934534,
+  "C_full": 0.6478319427824879
+ },
+ "LIHC": {
+  "selected": [
+   "clin_rep_expr",
+   "clin_expr",
+   "clin_rep_expr",
+   "full",
+   "clin_rep_expr"
+  ],
+  "C_sel": 0.6743847760444766,
+  "C_pooledset": 0.690785414700097,
+  "C_full": 0.6801474262780437
+ },
+ "COADREAD": {
+  "selected": [
+   "clin_rep",
+   "clin_rep",
+   "clin_rep",
+   "clin_rep",
+   "clin_rep"
+  ],
+  "C_sel": 0.784299380980753,
+  "C_pooledset": 0.7664938842659016,
+  "C_full": 0.7306314342342133
+ }
+}

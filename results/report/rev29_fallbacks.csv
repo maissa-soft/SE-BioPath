@@ -1,0 +1,361 @@
+endpoint,cohort,fold,model,max_abs_risk,replaced
+os,BRCA,0,CoxNet multimodal,1.6541227456108445,False
+os,BRCA,0,CoxNet multimodal + R1 + R2,2.538215952215036,False
+os,UCEC,0,CoxNet multimodal,2.4775275466507356,False
+os,UCEC,0,CoxNet multimodal + R1 + R2,2.353850751698209,False
+os,CESC,0,CoxNet multimodal,2.3853241049488436,False
+os,CESC,0,CoxNet multimodal + R1 + R2,2.374869295495059,False
+os,OV,0,CoxNet multimodal,0.5825476206681485,False
+os,OV,0,CoxNet multimodal + R1 + R2,0.5828259851380506,False
+os,HNSC,0,CoxNet multimodal,1.6406544623236698,False
+os,HNSC,0,CoxNet multimodal + R1 + R2,1.2704219354127293,False
+os,LUSC,0,CoxNet multimodal,0.5287274938350947,False
+os,LUSC,0,CoxNet multimodal + R1 + R2,0.5288381514521964,False
+os,SKCM,0,CoxNet multimodal,1.251825467321298,False
+os,SKCM,0,CoxNet multimodal + R1 + R2,1.251825467321298,False
+os,BLCA,0,CoxNet multimodal,2.1343587683895393,False
+os,BLCA,0,CoxNet multimodal + R1 + R2,2.0217412295139345,False
+os,LUAD,0,CoxNet multimodal,1.205665674071439,False
+os,LUAD,0,CoxNet multimodal + R1 + R2,1.205902778247666,False
+os,STAD,0,CoxNet multimodal,1.1730392863799666,False
+os,STAD,0,CoxNet multimodal + R1 + R2,1.500184192806093,False
+os,LIHC,0,CoxNet multimodal,5.706588958431476,False
+os,LIHC,0,CoxNet multimodal + R1 + R2,3.0642678655741094,False
+os,COADREAD,0,CoxNet multimodal,2.3295457864066895,False
+os,COADREAD,0,CoxNet multimodal + R1 + R2,2.3297989032520636,False
+os,BRCA,1,CoxNet multimodal,1.5990254141813112,False
+os,BRCA,1,CoxNet multimodal + R1 + R2,1.5992481282766549,False
+os,UCEC,1,CoxNet multimodal,1.6420296011491942,False
+os,UCEC,1,CoxNet multimodal + R1 + R2,1.642200143647211,False
+os,CESC,1,CoxNet multimodal,806.2584725257899,True
+os,CESC,1,CoxNet multimodal + R1 + R2,725.4616968163217,True
+os,OV,1,CoxNet multimodal,0.6195084154428964,False
+os,OV,1,CoxNet multimodal + R1 + R2,0.6195810757088492,False
+os,HNSC,1,CoxNet multimodal,1.8108201386554774,False
+os,HNSC,1,CoxNet multimodal + R1 + R2,4.144625173637872,False
+os,LUSC,1,CoxNet multimodal,0.9806132445320033,False
+os,LUSC,1,CoxNet multimodal + R1 + R2,1.0599980692196387,False
+os,SKCM,1,CoxNet multimodal,2.058897907605643,False
+os,SKCM,1,CoxNet multimodal + R1 + R2,2.058897907605643,False
+os,BLCA,1,CoxNet multimodal,1.2429799802420887,False
+os,BLCA,1,CoxNet multimodal + R1 + R2,1.2440005553500546,False
+os,LUAD,1,CoxNet multimodal,1.4461748001006367,False
+os,LUAD,1,CoxNet multimodal + R1 + R2,1.446450487115887,False
+os,STAD,1,CoxNet multimodal,1.7743370751968295,False
+os,STAD,1,CoxNet multimodal + R1 + R2,1.77551045325864,False
+os,LIHC,1,CoxNet multimodal,1.695106797010416,False
+os,LIHC,1,CoxNet multimodal + R1 + R2,1.790795931159206,False
+os,COADREAD,1,CoxNet multimodal,2.715881006939798,False
+os,COADREAD,1,CoxNet multimodal + R1 + R2,2.6734690280353273,False
+os,BRCA,2,CoxNet multimodal,2.333717137938492,False
+os,BRCA,2,CoxNet multimodal + R1 + R2,3.3352755257625875,False
+os,UCEC,2,CoxNet multimodal,1.5483994970598989,False
+os,UCEC,2,CoxNet multimodal + R1 + R2,1.1301813606454443,False
+os,CESC,2,CoxNet multimodal,1.6395962200127772,False
+os,CESC,2,CoxNet multimodal + R1 + R2,1.7349616593695563,False
+os,OV,2,CoxNet multimodal,0.6161736755544832,False
+os,OV,2,CoxNet multimodal + R1 + R2,0.6163913838800843,False
+os,HNSC,2,CoxNet multimodal,1.3761392902199878,False
+os,HNSC,2,CoxNet multimodal + R1 + R2,1.3765112360927376,False
+os,LUSC,2,CoxNet multimodal,1.0516557983193469,False
+os,LUSC,2,CoxNet multimodal + R1 + R2,1.0520926105937902,False
+os,SKCM,2,CoxNet multimodal,1.6935908992787538,False
+os,SKCM,2,CoxNet multimodal + R1 + R2,1.6935908992787538,False
+os,BLCA,2,CoxNet multimodal,1.98154558850957,False
+os,BLCA,2,CoxNet multimodal + R1 + R2,1.9917546583160197,False
+os,LUAD,2,CoxNet multimodal,1.7730449989827208,False
+os,LUAD,2,CoxNet multimodal + R1 + R2,1.7481866363916354,False
+os,STAD,2,CoxNet multimodal,1.4783117851426888,False
+os,STAD,2,CoxNet multimodal + R1 + R2,1.8984664166994312,False
+os,LIHC,2,CoxNet multimodal,2447.1702236691626,True
+os,LIHC,2,CoxNet multimodal + R1 + R2,1.261617445937237,False
+os,COADREAD,2,CoxNet multimodal,1.7893521530308125,False
+os,COADREAD,2,CoxNet multimodal + R1 + R2,1.5484888158349954,False
+os,BRCA,3,CoxNet multimodal,2.083502598908327,False
+os,BRCA,3,CoxNet multimodal + R1 + R2,2.0794862923510506,False
+os,UCEC,3,CoxNet multimodal,2.1286036873230127,False
+os,UCEC,3,CoxNet multimodal + R1 + R2,2.2124999532399383,False
+os,CESC,3,CoxNet multimodal,2.0809699643825934,False
+os,CESC,3,CoxNet multimodal + R1 + R2,1738.5223205138418,True
+os,OV,3,CoxNet multimodal,1048.7273910941767,True
+os,OV,3,CoxNet multimodal + R1 + R2,1261.7953262273734,True
+os,HNSC,3,CoxNet multimodal,2.040741043763157,False
+os,HNSC,3,CoxNet multimodal + R1 + R2,2.0535796334249317,False
+os,LUSC,3,CoxNet multimodal,0.9452149934784251,False
+os,LUSC,3,CoxNet multimodal + R1 + R2,0.9458827781678674,False
+os,SKCM,3,CoxNet multimodal,1.7550184493038532,False
+os,SKCM,3,CoxNet multimodal + R1 + R2,1.7550184493038532,False
+os,BLCA,3,CoxNet multimodal,1.4017969878174328,False
+os,BLCA,3,CoxNet multimodal + R1 + R2,1.4023423769461352,False
+os,LUAD,3,CoxNet multimodal,0.9862830571220761,False
+os,LUAD,3,CoxNet multimodal + R1 + R2,0.9860400976505469,False
+os,STAD,3,CoxNet multimodal,1.6540751047287374,False
+os,STAD,3,CoxNet multimodal + R1 + R2,1.6544743261789576,False
+os,LIHC,3,CoxNet multimodal,1.9111884108523234,False
+os,LIHC,3,CoxNet multimodal + R1 + R2,1.7840031364897095,False
+os,COADREAD,3,CoxNet multimodal,2.339727526033842,False
+os,COADREAD,3,CoxNet multimodal + R1 + R2,2.3400112209324027,False
+os,BRCA,4,CoxNet multimodal,2.855876114277504,False
+os,BRCA,4,CoxNet multimodal + R1 + R2,2.858591124052726,False
+os,UCEC,4,CoxNet multimodal,1.7779623665182334,False
+os,UCEC,4,CoxNet multimodal + R1 + R2,1.7780946062391414,False
+os,CESC,4,CoxNet multimodal,1.9754612643690743,False
+os,CESC,4,CoxNet multimodal + R1 + R2,2.326676719405375,False
+os,OV,4,CoxNet multimodal,6.4471174293281335,False
+os,OV,4,CoxNet multimodal + R1 + R2,6.640334648239508,False
+os,HNSC,4,CoxNet multimodal,1.1408323529887403,False
+os,HNSC,4,CoxNet multimodal + R1 + R2,1.1417301457962061,False
+os,LUSC,4,CoxNet multimodal,1.1354742285110169,False
+os,LUSC,4,CoxNet multimodal + R1 + R2,1.1384692561991685,False
+os,SKCM,4,CoxNet multimodal,1.832873174566976,False
+os,SKCM,4,CoxNet multimodal + R1 + R2,1.832873174566976,False
+os,BLCA,4,CoxNet multimodal,1.8999495637448716,False
+os,BLCA,4,CoxNet multimodal + R1 + R2,2.574073655608656,False
+os,LUAD,4,CoxNet multimodal,1.191141862903117,False
+os,LUAD,4,CoxNet multimodal + R1 + R2,1.643108756247932,False
+os,STAD,4,CoxNet multimodal,1.0997080315700918,False
+os,STAD,4,CoxNet multimodal + R1 + R2,1.1001110504276743,False
+os,LIHC,4,CoxNet multimodal,1.5390766768062563,False
+os,LIHC,4,CoxNet multimodal + R1 + R2,1.6603051307299892,False
+os,COADREAD,4,CoxNet multimodal,2.924718920086976,False
+os,COADREAD,4,CoxNet multimodal + R1 + R2,2.9161954197797515,False
+dss,BRCA,0,CoxNet multimodal,2.907091423053988,False
+dss,BRCA,0,CoxNet multimodal + R1 + R2,3.2133050845739892,False
+dss,UCEC,0,CoxNet multimodal,2.9052371861116786,False
+dss,UCEC,0,CoxNet multimodal + R1 + R2,2.3615353878828493,False
+dss,CESC,0,CoxNet multimodal,1.414129121552988,False
+dss,CESC,0,CoxNet multimodal + R1 + R2,1.246215518532563,False
+dss,OV,0,CoxNet multimodal,0.43961600543022356,False
+dss,OV,0,CoxNet multimodal + R1 + R2,0.4396876282433703,False
+dss,HNSC,0,CoxNet multimodal,1.067581010440228,False
+dss,HNSC,0,CoxNet multimodal + R1 + R2,1.0673962997125772,False
+dss,LUSC,0,CoxNet multimodal,1.4711877694804036,False
+dss,LUSC,0,CoxNet multimodal + R1 + R2,1.4716287494598415,False
+dss,SKCM,0,CoxNet multimodal,1.547664780139034,False
+dss,SKCM,0,CoxNet multimodal + R1 + R2,1.547664780139034,False
+dss,BLCA,0,CoxNet multimodal,2.2067996809929795,False
+dss,BLCA,0,CoxNet multimodal + R1 + R2,2.191987668913786,False
+dss,LUAD,0,CoxNet multimodal,1.0103233087883492,False
+dss,LUAD,0,CoxNet multimodal + R1 + R2,1.0104920192515259,False
+dss,STAD,0,CoxNet multimodal,1.0660288558193192,False
+dss,STAD,0,CoxNet multimodal + R1 + R2,1.0666902944582377,False
+dss,LIHC,0,CoxNet multimodal,1.57386976931166,False
+dss,LIHC,0,CoxNet multimodal + R1 + R2,1.5993832633291842,False
+dss,COADREAD,0,CoxNet multimodal,3.3733238072612672,False
+dss,COADREAD,0,CoxNet multimodal + R1 + R2,3.3694340855873435,False
+dss,BRCA,1,CoxNet multimodal,2.189736062320198,False
+dss,BRCA,1,CoxNet multimodal + R1 + R2,2.190323669160671,False
+dss,UCEC,1,CoxNet multimodal,2.7813128097844384,False
+dss,UCEC,1,CoxNet multimodal + R1 + R2,2.782428167256888,False
+dss,CESC,1,CoxNet multimodal,3.3865727720525247,False
+dss,CESC,1,CoxNet multimodal + R1 + R2,3.056732117870827,False
+dss,OV,1,CoxNet multimodal,0.9610796504085405,False
+dss,OV,1,CoxNet multimodal + R1 + R2,0.9612647096182424,False
+dss,HNSC,1,CoxNet multimodal,1.647310540513089,False
+dss,HNSC,1,CoxNet multimodal + R1 + R2,0.9793967795361093,False
+dss,LUSC,1,CoxNet multimodal,1.0921103834579908,False
+dss,LUSC,1,CoxNet multimodal + R1 + R2,1.0927209759320542,False
+dss,SKCM,1,CoxNet multimodal,1.8463731309358036,False
+dss,SKCM,1,CoxNet multimodal + R1 + R2,1.8463731309358036,False
+dss,BLCA,1,CoxNet multimodal,2.1467647782920087,False
+dss,BLCA,1,CoxNet multimodal + R1 + R2,1.5632175814385199,False
+dss,LUAD,1,CoxNet multimodal,1.666168933851809,False
+dss,LUAD,1,CoxNet multimodal + R1 + R2,1.6892646002543117,False
+dss,STAD,1,CoxNet multimodal,1.528970283382824,False
+dss,STAD,1,CoxNet multimodal + R1 + R2,1.5294845539923063,False
+dss,LIHC,1,CoxNet multimodal,2.9943167327932487,False
+dss,LIHC,1,CoxNet multimodal + R1 + R2,2.851625465122164,False
+dss,COADREAD,1,CoxNet multimodal,2.938329912786612,False
+dss,COADREAD,1,CoxNet multimodal + R1 + R2,2.916429671280929,False
+dss,BRCA,2,CoxNet multimodal,2.0293371189829994,False
+dss,BRCA,2,CoxNet multimodal + R1 + R2,2.0301276829890718,False
+dss,UCEC,2,CoxNet multimodal,2.7864682370231533,False
+dss,UCEC,2,CoxNet multimodal + R1 + R2,3.837712823205581,False
+dss,CESC,2,CoxNet multimodal,2.341756727666099,False
+dss,CESC,2,CoxNet multimodal + R1 + R2,2.390089403783285,False
+dss,OV,2,CoxNet multimodal,0.23755121179247066,False
+dss,OV,2,CoxNet multimodal + R1 + R2,0.23760652690098663,False
+dss,HNSC,2,CoxNet multimodal,2.0956392527325702,False
+dss,HNSC,2,CoxNet multimodal + R1 + R2,3.382183135632663,False
+dss,LUSC,2,CoxNet multimodal,1.0888353639546102,False
+dss,LUSC,2,CoxNet multimodal + R1 + R2,1.088752384217468,False
+dss,SKCM,2,CoxNet multimodal,1.5297340013632375,False
+dss,SKCM,2,CoxNet multimodal + R1 + R2,1.5297340013632375,False
+dss,BLCA,2,CoxNet multimodal,4.9171983325496225,False
+dss,BLCA,2,CoxNet multimodal + R1 + R2,4.775567981896052,False
+dss,LUAD,2,CoxNet multimodal,1.0468341898174154,False
+dss,LUAD,2,CoxNet multimodal + R1 + R2,1.0471518180016113,False
+dss,STAD,2,CoxNet multimodal,3.2750042080932813,False
+dss,STAD,2,CoxNet multimodal + R1 + R2,2.4406304040035103,False
+dss,LIHC,2,CoxNet multimodal,1.6737921274323468,False
+dss,LIHC,2,CoxNet multimodal + R1 + R2,1.7573380993552021,False
+dss,COADREAD,2,CoxNet multimodal,3.3745626771935617,False
+dss,COADREAD,2,CoxNet multimodal + R1 + R2,3.6128433529716153,False
+dss,BRCA,3,CoxNet multimodal,3.0929368376954764,False
+dss,BRCA,3,CoxNet multimodal + R1 + R2,587.9578878062558,True
+dss,UCEC,3,CoxNet multimodal,2.24324699143659,False
+dss,UCEC,3,CoxNet multimodal + R1 + R2,2.243465286670456,False
+dss,CESC,3,CoxNet multimodal,2.0286579600606935,False
+dss,CESC,3,CoxNet multimodal + R1 + R2,1.9538187640736613,False
+dss,OV,3,CoxNet multimodal,6.988231924898868,False
+dss,OV,3,CoxNet multimodal + R1 + R2,0.2709670127554465,False
+dss,HNSC,3,CoxNet multimodal,1.4574734792612498,False
+dss,HNSC,3,CoxNet multimodal + R1 + R2,1.4585445741719987,False
+dss,LUSC,3,CoxNet multimodal,1.2541980301946225,False
+dss,LUSC,3,CoxNet multimodal + R1 + R2,1.2547302587349813,False
+dss,SKCM,3,CoxNet multimodal,3.0578184385679448,False
+dss,SKCM,3,CoxNet multimodal + R1 + R2,3.0578184385679448,False
+dss,BLCA,3,CoxNet multimodal,1.7263981733490699,False
+dss,BLCA,3,CoxNet multimodal + R1 + R2,1.699762500435917,False
+dss,LUAD,3,CoxNet multimodal,1.4946465393936164,False
+dss,LUAD,3,CoxNet multimodal + R1 + R2,1.496076658422588,False
+dss,STAD,3,CoxNet multimodal,0.8487269261018047,False
+dss,STAD,3,CoxNet multimodal + R1 + R2,0.8490576664886227,False
+dss,LIHC,3,CoxNet multimodal,2.582180253498178,False
+dss,LIHC,3,CoxNet multimodal + R1 + R2,4.658627817762542,False
+dss,COADREAD,3,CoxNet multimodal,2.603905473414097,False
+dss,COADREAD,3,CoxNet multimodal + R1 + R2,2.604194116850144,False
+dss,BRCA,4,CoxNet multimodal,3.199034311012804,False
+dss,BRCA,4,CoxNet multimodal + R1 + R2,3.302854127592611,False
+dss,UCEC,4,CoxNet multimodal,1.6638363658066018,False
+dss,UCEC,4,CoxNet multimodal + R1 + R2,1.6640980902765001,False
+dss,CESC,4,CoxNet multimodal,2.1641211954382134,False
+dss,CESC,4,CoxNet multimodal + R1 + R2,4.289456678453729,False
+dss,OV,4,CoxNet multimodal,1.0099570202350694,False
+dss,OV,4,CoxNet multimodal + R1 + R2,1.0100002206294767,False
+dss,HNSC,4,CoxNet multimodal,2.1951233486311033,False
+dss,HNSC,4,CoxNet multimodal + R1 + R2,2.198540775466083,False
+dss,LUSC,4,CoxNet multimodal,1.9400542998255688,False
+dss,LUSC,4,CoxNet multimodal + R1 + R2,1.9405298573814123,False
+dss,SKCM,4,CoxNet multimodal,1.5498816831460234,False
+dss,SKCM,4,CoxNet multimodal + R1 + R2,1.5498816831460234,False
+dss,BLCA,4,CoxNet multimodal,2.330375087973815,False
+dss,BLCA,4,CoxNet multimodal + R1 + R2,2.3312332224886525,False
+dss,LUAD,4,CoxNet multimodal,0.6991698414441668,False
+dss,LUAD,4,CoxNet multimodal + R1 + R2,513.5477841232761,True
+dss,STAD,4,CoxNet multimodal,1.1312180836595516,False
+dss,STAD,4,CoxNet multimodal + R1 + R2,1.1274657983028955,False
+dss,LIHC,4,CoxNet multimodal,1.9751210873849747,False
+dss,LIHC,4,CoxNet multimodal + R1 + R2,2.1620288212510372,False
+dss,COADREAD,4,CoxNet multimodal,2.9537599473425296,False
+dss,COADREAD,4,CoxNet multimodal + R1 + R2,2.954394997977165,False
+pfs,BRCA,0,CoxNet multimodal,3.532449426993491,False
+pfs,BRCA,0,CoxNet multimodal + R1 + R2,3.522279258197546,False
+pfs,UCEC,0,CoxNet multimodal,1.7118765434353438,False
+pfs,UCEC,0,CoxNet multimodal + R1 + R2,1.7122156140046065,False
+pfs,CESC,0,CoxNet multimodal,5.404162046523418,False
+pfs,CESC,0,CoxNet multimodal + R1 + R2,0.4913091803296347,False
+pfs,OV,0,CoxNet multimodal,0.1613858202367175,False
+pfs,OV,0,CoxNet multimodal + R1 + R2,0.16145675734016307,False
+pfs,HNSC,0,CoxNet multimodal,0.6643549092668914,False
+pfs,HNSC,0,CoxNet multimodal + R1 + R2,0.6645070090876085,False
+pfs,LUSC,0,CoxNet multimodal,0.7702005447662352,False
+pfs,LUSC,0,CoxNet multimodal + R1 + R2,0.7702889526993897,False
+pfs,SKCM,0,CoxNet multimodal,1.2691837198165539,False
+pfs,SKCM,0,CoxNet multimodal + R1 + R2,1.2691837198165539,False
+pfs,BLCA,0,CoxNet multimodal,1.5131685905132584,False
+pfs,BLCA,0,CoxNet multimodal + R1 + R2,1.5136365944059798,False
+pfs,LUAD,0,CoxNet multimodal,0.836712808394983,False
+pfs,LUAD,0,CoxNet multimodal + R1 + R2,0.8368965891673865,False
+pfs,STAD,0,CoxNet multimodal,1.0456705844908565,False
+pfs,STAD,0,CoxNet multimodal + R1 + R2,0.6214668658459949,False
+pfs,LIHC,0,CoxNet multimodal,1.1470269872050558,False
+pfs,LIHC,0,CoxNet multimodal + R1 + R2,1.1479258076296108,False
+pfs,COADREAD,0,CoxNet multimodal,1.7643381306825534,False
+pfs,COADREAD,0,CoxNet multimodal + R1 + R2,1.7645535026067862,False
+pfs,BRCA,1,CoxNet multimodal,3.0252115349297064,False
+pfs,BRCA,1,CoxNet multimodal + R1 + R2,3.0194304590459504,False
+pfs,UCEC,1,CoxNet multimodal,1.5766714308841885,False
+pfs,UCEC,1,CoxNet multimodal + R1 + R2,1.563089407150999,False
+pfs,CESC,1,CoxNet multimodal,0.8251294698313492,False
+pfs,CESC,1,CoxNet multimodal + R1 + R2,0.8256531284816392,False
+pfs,OV,1,CoxNet multimodal,0.17418207347342135,False
+pfs,OV,1,CoxNet multimodal + R1 + R2,0.17429810496779063,False
+pfs,HNSC,1,CoxNet multimodal,1.5900266267344343,False
+pfs,HNSC,1,CoxNet multimodal + R1 + R2,1.584470334313589,False
+pfs,LUSC,1,CoxNet multimodal,0.4988848623226037,False
+pfs,LUSC,1,CoxNet multimodal + R1 + R2,0.49907198413003034,False
+pfs,SKCM,1,CoxNet multimodal,1.0852166400087366,False
+pfs,SKCM,1,CoxNet multimodal + R1 + R2,1.0852166400087366,False
+pfs,BLCA,1,CoxNet multimodal,2.402827882146921,False
+pfs,BLCA,1,CoxNet multimodal + R1 + R2,2.4097515915018337,False
+pfs,LUAD,1,CoxNet multimodal,0.711477259937454,False
+pfs,LUAD,1,CoxNet multimodal + R1 + R2,0.7122275503729355,False
+pfs,STAD,1,CoxNet multimodal,0.9784280087274417,False
+pfs,STAD,1,CoxNet multimodal + R1 + R2,1.7741871745779942,False
+pfs,LIHC,1,CoxNet multimodal,0.965547483369402,False
+pfs,LIHC,1,CoxNet multimodal + R1 + R2,0.9657346796585728,False
+pfs,COADREAD,1,CoxNet multimodal,1.9205839878958337,False
+pfs,COADREAD,1,CoxNet multimodal + R1 + R2,1.920824403467457,False
+pfs,BRCA,2,CoxNet multimodal,1.8791894406601917,False
+pfs,BRCA,2,CoxNet multimodal + R1 + R2,1.8791002483650345,False
+pfs,UCEC,2,CoxNet multimodal,2.0505822591834613,False
+pfs,UCEC,2,CoxNet multimodal + R1 + R2,1.575181486886879,False
+pfs,CESC,2,CoxNet multimodal,2.4000702692079736,False
+pfs,CESC,2,CoxNet multimodal + R1 + R2,2.512608838368557,False
+pfs,OV,2,CoxNet multimodal,0.6291256840887259,False
+pfs,OV,2,CoxNet multimodal + R1 + R2,0.6295918652247938,False
+pfs,HNSC,2,CoxNet multimodal,1.7543075732570972,False
+pfs,HNSC,2,CoxNet multimodal + R1 + R2,1.796197340291348,False
+pfs,LUSC,2,CoxNet multimodal,0.7245864946583922,False
+pfs,LUSC,2,CoxNet multimodal + R1 + R2,0.7247846112193593,False
+pfs,SKCM,2,CoxNet multimodal,1.4966704504079156,False
+pfs,SKCM,2,CoxNet multimodal + R1 + R2,1.4966704504079156,False
+pfs,BLCA,2,CoxNet multimodal,0.9363382289511716,False
+pfs,BLCA,2,CoxNet multimodal + R1 + R2,0.9365457639137469,False
+pfs,LUAD,2,CoxNet multimodal,0.8317468857116964,False
+pfs,LUAD,2,CoxNet multimodal + R1 + R2,0.8319169785501965,False
+pfs,STAD,2,CoxNet multimodal,1.2195052165131313,False
+pfs,STAD,2,CoxNet multimodal + R1 + R2,1.2206390030915157,False
+pfs,LIHC,2,CoxNet multimodal,2.093197404643898,False
+pfs,LIHC,2,CoxNet multimodal + R1 + R2,2.067297500102251,False
+pfs,COADREAD,2,CoxNet multimodal,2.166220088210394,False
+pfs,COADREAD,2,CoxNet multimodal + R1 + R2,2.1663590496641754,False
+pfs,BRCA,3,CoxNet multimodal,2.406876310878753,False
+pfs,BRCA,3,CoxNet multimodal + R1 + R2,3.1246534200620713,False
+pfs,UCEC,3,CoxNet multimodal,1.7650920415832563,False
+pfs,UCEC,3,CoxNet multimodal + R1 + R2,1.7045069055776427,False
+pfs,CESC,3,CoxNet multimodal,1.7469358639815942,False
+pfs,CESC,3,CoxNet multimodal + R1 + R2,4476.299477000247,True
+pfs,OV,3,CoxNet multimodal,0.7331228483482872,False
+pfs,OV,3,CoxNet multimodal + R1 + R2,0.7338258092197885,False
+pfs,HNSC,3,CoxNet multimodal,1.4651080208815517,False
+pfs,HNSC,3,CoxNet multimodal + R1 + R2,1.47102086477401,False
+pfs,LUSC,3,CoxNet multimodal,1.0830411911754487,False
+pfs,LUSC,3,CoxNet multimodal + R1 + R2,1.083512352442259,False
+pfs,SKCM,3,CoxNet multimodal,1.1331749752860096,False
+pfs,SKCM,3,CoxNet multimodal + R1 + R2,1.1331749752860096,False
+pfs,BLCA,3,CoxNet multimodal,1.1986382670959899,False
+pfs,BLCA,3,CoxNet multimodal + R1 + R2,1.9893144174456303,False
+pfs,LUAD,3,CoxNet multimodal,0.6028928901487302,False
+pfs,LUAD,3,CoxNet multimodal + R1 + R2,0.6030677739540904,False
+pfs,STAD,3,CoxNet multimodal,0.948387666563297,False
+pfs,STAD,3,CoxNet multimodal + R1 + R2,0.9487173781940598,False
+pfs,LIHC,3,CoxNet multimodal,0.932321052473567,False
+pfs,LIHC,3,CoxNet multimodal + R1 + R2,0.9256194726042306,False
+pfs,COADREAD,3,CoxNet multimodal,2.6460637039099755,False
+pfs,COADREAD,3,CoxNet multimodal + R1 + R2,2.646290107333342,False
+pfs,BRCA,4,CoxNet multimodal,2.322844385316809,False
+pfs,BRCA,4,CoxNet multimodal + R1 + R2,2.3235703388444513,False
+pfs,UCEC,4,CoxNet multimodal,1.308121872931149,False
+pfs,UCEC,4,CoxNet multimodal + R1 + R2,2.725935241083604,False
+pfs,CESC,4,CoxNet multimodal,0.9444760775151065,False
+pfs,CESC,4,CoxNet multimodal + R1 + R2,0.944918344352039,False
+pfs,OV,4,CoxNet multimodal,0.6365428234377853,False
+pfs,OV,4,CoxNet multimodal + R1 + R2,0.636635785862639,False
+pfs,HNSC,4,CoxNet multimodal,1.3319264657637215,False
+pfs,HNSC,4,CoxNet multimodal + R1 + R2,1.3388993842654875,False
+pfs,LUSC,4,CoxNet multimodal,0.7883898362280649,False
+pfs,LUSC,4,CoxNet multimodal + R1 + R2,0.7886403088899712,False
+pfs,SKCM,4,CoxNet multimodal,1.7267539457842265,False
+pfs,SKCM,4,CoxNet multimodal + R1 + R2,1.7267539457842265,False
+pfs,BLCA,4,CoxNet multimodal,2.2778067167761833,False
+pfs,BLCA,4,CoxNet multimodal + R1 + R2,2.2372487904677767,False
+pfs,LUAD,4,CoxNet multimodal,0.8929209858170482,False
+pfs,LUAD,4,CoxNet multimodal + R1 + R2,0.89310215540879,False
+pfs,STAD,4,CoxNet multimodal,1.4456036080440664,False
+pfs,STAD,4,CoxNet multimodal + R1 + R2,1.4528615033819718,False
+pfs,LIHC,4,CoxNet multimodal,1.0207040379620107,False
+pfs,LIHC,4,CoxNet multimodal + R1 + R2,1.0208358830236912,False
+pfs,COADREAD,4,CoxNet multimodal,2.0072580595783727,False
+pfs,COADREAD,4,CoxNet multimodal + R1 + R2,2.0075829297736947,False

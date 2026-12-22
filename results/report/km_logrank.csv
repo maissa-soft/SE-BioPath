@@ -1,0 +1,5 @@
+cohort,model,logrank_p,n_low,n_high
+BRCA,SE-BioPath (joint pan-gyn) [linear clinical],1.3811968752055656e-06,494,487
+UCEC,SE-BioPath (joint pan-gyn) [linear clinical],1.6459072747614549e-09,254,251
+CESC,SE-BioPath (joint pan-gyn) [linear clinical],0.00011018392162168886,132,130
+OV,SE-BioPath (joint pan-gyn) [linear clinical],0.052260544063357825,93,107

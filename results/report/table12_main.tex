@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{\rev{Nested 5-fold cross-validation on the 12 evaluated cohorts (overall survival, Harrell's C, mean over outer folds; same folds for all models). Per-cohort models are trained on one cohort; joint models on several cancer types. Bold: best per cohort.}}
+\label{tab:main}
+\footnotesize\color{revorange}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccccccc|c}
+\toprule
+Model & BRCA & UCEC & CESC & OV & HNSC & LUSC & SKCM & BLCA & LUAD & STAD & LIHC & COADREAD & Mean\\
+\midrule
+Cox age + stage (+ grade) & 0.750 & 0.777 & 0.527 & 0.585 & 0.594 & 0.575 & 0.644 & 0.646 & 0.680 & 0.644 & 0.625 & 0.710 & 0.646\\
+Ridge Cox, all clinical variables & 0.735 & 0.765 & 0.534 & 0.587 & 0.654 & 0.588 & 0.645 & 0.652 & 0.659 & 0.645 & 0.631 & 0.724 & 0.652\\
+\midrule
+CoxNet (elastic net) & 0.730 & 0.764 & 0.676 & 0.628 & 0.665 & 0.538 & 0.669 & 0.665 & 0.684 & 0.632 & 0.668 & 0.732 & 0.671\\
+Random Survival Forest & 0.697 & 0.727 & 0.615 & 0.538 & 0.605 & 0.550 & 0.669 & 0.666 & 0.671 & 0.597 & 0.664 & 0.718 & 0.643\\
+DeepSurv (early concatenation) & 0.664 & 0.690 & 0.685 & 0.587 & 0.604 & 0.506 & 0.637 & 0.643 & 0.632 & 0.560 & 0.682 & 0.606 & 0.625\\
+PathwaySparseNet (constrained topology) & 0.709 & 0.727 & \textbf{0.712} & 0.635 & 0.638 & 0.542 & 0.679 & 0.665 & 0.668 & 0.610 & 0.690 & 0.664 & 0.662\\
+Unweighted multimodal Transformer & 0.616 & 0.712 & 0.613 & 0.540 & 0.622 & 0.516 & 0.634 & 0.617 & 0.645 & 0.567 & 0.629 & 0.641 & 0.612\\
+\midrule
+Per cohort, 3 modalities & 0.738 & 0.716 & 0.641 & 0.534 & 0.636 & 0.583 & 0.683 & 0.646 & 0.686 & 0.641 & 0.650 & 0.734 & 0.657\\
+Joint, 12 cancer types, 3 modalities & 0.745 & 0.760 & 0.676 & 0.603 & 0.655 & 0.599 & 0.666 & \textbf{0.700} & 0.685 & 0.642 & 0.691 & 0.734 & 0.680\\
+Joint, 33 cancer types, 3 modalities & 0.746 & 0.758 & 0.672 & 0.620 & 0.657 & 0.603 & 0.681 & 0.688 & 0.688 & 0.660 & \textbf{0.710} & 0.737 & 0.685\\
+\textbf{Joint, 33 types, 4 modalities (final)} & \textbf{0.764} & 0.773 & 0.672 & 0.632 & \textbf{0.691} & \textbf{0.617} & 0.669 & 0.699 & 0.699 & \textbf{0.664} & 0.700 & \textbf{0.773} & 0.696\\
+Final + CoxNet, rank ensemble & 0.764 & \textbf{0.781} & 0.698 & \textbf{0.645} & \textbf{0.691} & 0.584 & \textbf{0.683} & 0.692 & \textbf{0.704} & 0.661 & 0.698 & 0.765 & 0.697\\
+\bottomrule
+\end{tabular}}
+\end{table*}

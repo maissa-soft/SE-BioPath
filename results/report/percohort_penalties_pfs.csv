@@ -1,0 +1,241 @@
+fold,cohort,model,alpha_orig,orig_at_bound,alpha_wide,wide_at_bound
+0,BRCA,CoxPH clinical,10.0,True,100.0,False
+0,BRCA,CoxPH clinical + R1,10.0,True,100.0,False
+0,BRCA,CoxNet multimodal,0.05,True,0.03,False
+0,BRCA,CoxNet multimodal + R1 + R2,0.05,True,0.03,False
+0,UCEC,CoxPH clinical,1.0,False,0.001,True
+0,UCEC,CoxPH clinical + R1,10.0,True,1000.0,True
+0,UCEC,CoxNet multimodal,0.1,False,0.1,False
+0,UCEC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+0,CESC,CoxPH clinical,10.0,True,1000.0,True
+0,CESC,CoxPH clinical + R1,10.0,True,1000.0,True
+0,CESC,CoxNet multimodal,0.1,False,0.02,False
+0,CESC,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+0,OV,CoxPH clinical,1.0,False,1000.0,True
+0,OV,CoxPH clinical + R1,0.1,True,0.001,True
+0,OV,CoxNet multimodal,0.3,True,0.3,False
+0,OV,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+0,HNSC,CoxPH clinical,10.0,True,1000.0,True
+0,HNSC,CoxPH clinical + R1,10.0,True,1000.0,True
+0,HNSC,CoxNet multimodal,0.1,False,0.1,False
+0,HNSC,CoxNet multimodal + R1 + R2,0.05,True,0.05,False
+0,LUSC,CoxPH clinical,10.0,True,1000.0,True
+0,LUSC,CoxPH clinical + R1,10.0,True,1000.0,True
+0,LUSC,CoxNet multimodal,0.3,True,0.2,False
+0,LUSC,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+0,SKCM,CoxPH clinical,10.0,True,100.0,False
+0,SKCM,CoxPH clinical + R1,10.0,True,100.0,False
+0,SKCM,CoxNet multimodal,0.3,True,0.5,True
+0,SKCM,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+0,BLCA,CoxPH clinical,10.0,True,3.0,False
+0,BLCA,CoxPH clinical + R1,10.0,True,30.0,False
+0,BLCA,CoxNet multimodal,0.3,True,0.2,False
+0,BLCA,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+0,LUAD,CoxPH clinical,1.0,False,1000.0,True
+0,LUAD,CoxPH clinical + R1,10.0,True,1000.0,True
+0,LUAD,CoxNet multimodal,0.3,True,0.5,True
+0,LUAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+0,STAD,CoxPH clinical,10.0,True,100.0,False
+0,STAD,CoxPH clinical + R1,10.0,True,1000.0,True
+0,STAD,CoxNet multimodal,0.3,True,0.2,False
+0,STAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+0,LIHC,CoxPH clinical,0.1,True,30.0,False
+0,LIHC,CoxPH clinical + R1,10.0,True,1000.0,True
+0,LIHC,CoxNet multimodal,0.3,True,0.2,False
+0,LIHC,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+0,COADREAD,CoxPH clinical,10.0,True,10.0,False
+0,COADREAD,CoxPH clinical + R1,10.0,True,1000.0,True
+0,COADREAD,CoxNet multimodal,0.3,True,0.5,True
+0,COADREAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+1,BRCA,CoxPH clinical,10.0,True,100.0,False
+1,BRCA,CoxPH clinical + R1,10.0,True,1000.0,True
+1,BRCA,CoxNet multimodal,0.1,False,0.1,False
+1,BRCA,CoxNet multimodal + R1 + R2,0.1,False,0.03,False
+1,UCEC,CoxPH clinical,10.0,True,30.0,False
+1,UCEC,CoxPH clinical + R1,10.0,True,1000.0,True
+1,UCEC,CoxNet multimodal,0.1,False,0.1,False
+1,UCEC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,CESC,CoxPH clinical,0.1,True,0.01,False
+1,CESC,CoxPH clinical + R1,10.0,True,10.0,False
+1,CESC,CoxNet multimodal,0.1,False,0.2,False
+1,CESC,CoxNet multimodal + R1 + R2,0.1,False,0.2,False
+1,OV,CoxPH clinical,10.0,True,100.0,False
+1,OV,CoxPH clinical + R1,10.0,True,1000.0,True
+1,OV,CoxNet multimodal,0.3,True,0.5,True
+1,OV,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+1,HNSC,CoxPH clinical,10.0,True,1000.0,True
+1,HNSC,CoxPH clinical + R1,10.0,True,100.0,False
+1,HNSC,CoxNet multimodal,0.1,False,0.1,False
+1,HNSC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,LUSC,CoxPH clinical,10.0,True,1000.0,True
+1,LUSC,CoxPH clinical + R1,10.0,True,1000.0,True
+1,LUSC,CoxNet multimodal,0.3,True,0.5,True
+1,LUSC,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+1,SKCM,CoxPH clinical,10.0,True,1000.0,True
+1,SKCM,CoxPH clinical + R1,10.0,True,1000.0,True
+1,SKCM,CoxNet multimodal,0.3,True,0.5,True
+1,SKCM,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+1,BLCA,CoxPH clinical,10.0,True,30.0,False
+1,BLCA,CoxPH clinical + R1,10.0,True,100.0,False
+1,BLCA,CoxNet multimodal,0.1,False,0.1,False
+1,BLCA,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,LUAD,CoxPH clinical,1.0,False,1000.0,True
+1,LUAD,CoxPH clinical + R1,10.0,True,1000.0,True
+1,LUAD,CoxNet multimodal,0.1,False,0.1,False
+1,LUAD,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,STAD,CoxPH clinical,10.0,True,1000.0,True
+1,STAD,CoxPH clinical + R1,10.0,True,3.0,False
+1,STAD,CoxNet multimodal,0.1,False,0.1,False
+1,STAD,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,LIHC,CoxPH clinical,10.0,True,1000.0,True
+1,LIHC,CoxPH clinical + R1,10.0,True,1000.0,True
+1,LIHC,CoxNet multimodal,0.1,False,0.1,False
+1,LIHC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+1,COADREAD,CoxPH clinical,10.0,True,3.0,False
+1,COADREAD,CoxPH clinical + R1,10.0,True,30.0,False
+1,COADREAD,CoxNet multimodal,0.3,True,0.5,True
+1,COADREAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+2,BRCA,CoxPH clinical,10.0,True,100.0,False
+2,BRCA,CoxPH clinical + R1,10.0,True,100.0,False
+2,BRCA,CoxNet multimodal,0.3,True,0.5,True
+2,BRCA,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+2,UCEC,CoxPH clinical,10.0,True,10.0,False
+2,UCEC,CoxPH clinical + R1,10.0,True,1000.0,True
+2,UCEC,CoxNet multimodal,0.05,True,0.05,False
+2,UCEC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+2,CESC,CoxPH clinical,10.0,True,1000.0,True
+2,CESC,CoxPH clinical + R1,10.0,True,1000.0,True
+2,CESC,CoxNet multimodal,0.1,False,0.1,False
+2,CESC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+2,OV,CoxPH clinical,10.0,True,1000.0,True
+2,OV,CoxPH clinical + R1,0.1,True,0.001,True
+2,OV,CoxNet multimodal,0.3,True,0.3,False
+2,OV,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+2,HNSC,CoxPH clinical,10.0,True,1000.0,True
+2,HNSC,CoxPH clinical + R1,10.0,True,30.0,False
+2,HNSC,CoxNet multimodal,0.1,False,0.1,False
+2,HNSC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+2,LUSC,CoxPH clinical,10.0,True,1000.0,True
+2,LUSC,CoxPH clinical + R1,10.0,True,1000.0,True
+2,LUSC,CoxNet multimodal,0.3,True,0.2,False
+2,LUSC,CoxNet multimodal + R1 + R2,0.1,False,0.2,False
+2,SKCM,CoxPH clinical,10.0,True,1000.0,True
+2,SKCM,CoxPH clinical + R1,10.0,True,1000.0,True
+2,SKCM,CoxNet multimodal,0.3,True,0.5,True
+2,SKCM,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+2,BLCA,CoxPH clinical,10.0,True,10.0,False
+2,BLCA,CoxPH clinical + R1,10.0,True,1000.0,True
+2,BLCA,CoxNet multimodal,0.3,True,0.5,True
+2,BLCA,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+2,LUAD,CoxPH clinical,10.0,True,1000.0,True
+2,LUAD,CoxPH clinical + R1,10.0,True,1000.0,True
+2,LUAD,CoxNet multimodal,0.1,False,0.1,False
+2,LUAD,CoxNet multimodal + R1 + R2,0.05,True,0.05,False
+2,STAD,CoxPH clinical,10.0,True,100.0,False
+2,STAD,CoxPH clinical + R1,10.0,True,30.0,False
+2,STAD,CoxNet multimodal,0.3,True,0.2,False
+2,STAD,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+2,LIHC,CoxPH clinical,10.0,True,1000.0,True
+2,LIHC,CoxPH clinical + R1,10.0,True,1000.0,True
+2,LIHC,CoxNet multimodal,0.1,False,0.1,False
+2,LIHC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+2,COADREAD,CoxPH clinical,10.0,True,10.0,False
+2,COADREAD,CoxPH clinical + R1,10.0,True,100.0,False
+2,COADREAD,CoxNet multimodal,0.3,True,0.5,True
+2,COADREAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+3,BRCA,CoxPH clinical,10.0,True,1000.0,True
+3,BRCA,CoxPH clinical + R1,10.0,True,100.0,False
+3,BRCA,CoxNet multimodal,0.3,True,0.5,True
+3,BRCA,CoxNet multimodal + R1 + R2,0.05,True,0.05,False
+3,UCEC,CoxPH clinical,0.1,True,1000.0,True
+3,UCEC,CoxPH clinical + R1,10.0,True,1000.0,True
+3,UCEC,CoxNet multimodal,0.1,False,0.1,False
+3,UCEC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+3,CESC,CoxPH clinical,0.1,True,0.3,False
+3,CESC,CoxPH clinical + R1,0.1,True,0.1,False
+3,CESC,CoxNet multimodal,0.1,False,0.1,False
+3,CESC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+3,OV,CoxPH clinical,10.0,True,100.0,False
+3,OV,CoxPH clinical + R1,0.1,True,0.03,False
+3,OV,CoxNet multimodal,0.1,False,0.2,False
+3,OV,CoxNet multimodal + R1 + R2,0.1,False,0.2,False
+3,HNSC,CoxPH clinical,10.0,True,1000.0,True
+3,HNSC,CoxPH clinical + R1,10.0,True,30.0,False
+3,HNSC,CoxNet multimodal,0.1,False,0.1,False
+3,HNSC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+3,LUSC,CoxPH clinical,10.0,True,1000.0,True
+3,LUSC,CoxPH clinical + R1,10.0,True,100.0,False
+3,LUSC,CoxNet multimodal,0.3,True,0.5,True
+3,LUSC,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+3,SKCM,CoxPH clinical,10.0,True,1000.0,True
+3,SKCM,CoxPH clinical + R1,10.0,True,1000.0,True
+3,SKCM,CoxNet multimodal,0.3,True,0.3,False
+3,SKCM,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+3,BLCA,CoxPH clinical,0.1,True,0.1,False
+3,BLCA,CoxPH clinical + R1,10.0,True,1000.0,True
+3,BLCA,CoxNet multimodal,0.1,False,0.1,False
+3,BLCA,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+3,LUAD,CoxPH clinical,10.0,True,1000.0,True
+3,LUAD,CoxPH clinical + R1,10.0,True,1000.0,True
+3,LUAD,CoxNet multimodal,0.3,True,0.2,False
+3,LUAD,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+3,STAD,CoxPH clinical,10.0,True,100.0,False
+3,STAD,CoxPH clinical + R1,10.0,True,100.0,False
+3,STAD,CoxNet multimodal,0.1,False,0.1,False
+3,STAD,CoxNet multimodal + R1 + R2,0.05,True,0.05,False
+3,LIHC,CoxPH clinical,10.0,True,30.0,False
+3,LIHC,CoxPH clinical + R1,10.0,True,1000.0,True
+3,LIHC,CoxNet multimodal,0.3,True,0.2,False
+3,LIHC,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+3,COADREAD,CoxPH clinical,10.0,True,30.0,False
+3,COADREAD,CoxPH clinical + R1,10.0,True,100.0,False
+3,COADREAD,CoxNet multimodal,0.3,True,0.2,False
+3,COADREAD,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+4,BRCA,CoxPH clinical,10.0,True,100.0,False
+4,BRCA,CoxPH clinical + R1,10.0,True,1000.0,True
+4,BRCA,CoxNet multimodal,0.3,True,0.5,True
+4,BRCA,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+4,UCEC,CoxPH clinical,10.0,True,1000.0,True
+4,UCEC,CoxPH clinical + R1,10.0,True,1000.0,True
+4,UCEC,CoxNet multimodal,0.1,False,0.1,False
+4,UCEC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+4,CESC,CoxPH clinical,1.0,False,100.0,False
+4,CESC,CoxPH clinical + R1,0.1,True,0.3,False
+4,CESC,CoxNet multimodal,0.1,False,0.1,False
+4,CESC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+4,OV,CoxPH clinical,0.1,True,0.001,True
+4,OV,CoxPH clinical + R1,0.1,True,0.1,False
+4,OV,CoxNet multimodal,0.3,True,0.3,False
+4,OV,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+4,HNSC,CoxPH clinical,1.0,False,1000.0,True
+4,HNSC,CoxPH clinical + R1,10.0,True,1000.0,True
+4,HNSC,CoxNet multimodal,0.1,False,0.1,False
+4,HNSC,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+4,LUSC,CoxPH clinical,10.0,True,10.0,False
+4,LUSC,CoxPH clinical + R1,10.0,True,1000.0,True
+4,LUSC,CoxNet multimodal,0.3,True,0.5,True
+4,LUSC,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+4,SKCM,CoxPH clinical,10.0,True,30.0,False
+4,SKCM,CoxPH clinical + R1,10.0,True,30.0,False
+4,SKCM,CoxNet multimodal,0.3,True,0.5,True
+4,SKCM,CoxNet multimodal + R1 + R2,0.3,True,0.5,True
+4,BLCA,CoxPH clinical,10.0,True,30.0,False
+4,BLCA,CoxPH clinical + R1,10.0,True,30.0,False
+4,BLCA,CoxNet multimodal,0.05,True,0.05,False
+4,BLCA,CoxNet multimodal + R1 + R2,0.05,True,0.05,False
+4,LUAD,CoxPH clinical,1.0,False,1000.0,True
+4,LUAD,CoxPH clinical + R1,10.0,True,1000.0,True
+4,LUAD,CoxNet multimodal,0.3,True,0.2,False
+4,LUAD,CoxNet multimodal + R1 + R2,0.3,True,0.2,False
+4,STAD,CoxPH clinical,10.0,True,100.0,False
+4,STAD,CoxPH clinical + R1,10.0,True,30.0,False
+4,STAD,CoxNet multimodal,0.1,False,0.1,False
+4,STAD,CoxNet multimodal + R1 + R2,0.1,False,0.1,False
+4,LIHC,CoxPH clinical,0.1,True,100.0,False
+4,LIHC,CoxPH clinical + R1,10.0,True,1000.0,True
+4,LIHC,CoxNet multimodal,0.3,True,0.3,False
+4,LIHC,CoxNet multimodal + R1 + R2,0.3,True,0.3,False
+4,COADREAD,CoxPH clinical,1.0,False,3.0,False
+4,COADREAD,CoxPH clinical + R1,10.0,True,1000.0,True
+4,COADREAD,CoxNet multimodal,0.3,True,0.5,True
+4,COADREAD,CoxNet multimodal + R1 + R2,0.3,True,0.5,True

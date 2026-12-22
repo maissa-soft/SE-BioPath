@@ -1,0 +1,36 @@
+{
+ "all 32 studies": [
+  {
+   "covariate": "inc",
+   "exp(coef)": 1.0622573713803332,
+   "exp(coef) lower 95%": 0.9540447580026744,
+   "exp(coef) upper 95%": 1.182744010264445,
+   "p": 0.27056467705531084
+  }
+ ],
+ "12 evaluated cohorts": [
+  {
+   "covariate": "inc",
+   "exp(coef)": 1.0719970587413403,
+   "exp(coef) lower 95%": 0.9212023806327184,
+   "exp(coef) upper 95%": 1.2474758186803465,
+   "p": 0.368737557810747
+  }
+ ],
+ "all 32, by missing modality": [
+  {
+   "covariate": "no_expr",
+   "exp(coef)": 0.908064003317765,
+   "exp(coef) lower 95%": 0.7918872552020965,
+   "exp(coef) upper 95%": 1.0412848908788739,
+   "p": 0.16735401727377563
+  },
+  {
+   "covariate": "no_mut",
+   "exp(coef)": 1.0743015417543873,
+   "exp(coef) lower 95%": 0.9563993103023016,
+   "exp(coef) upper 95%": 1.2067384304690207,
+   "p": 0.22691015551098329
+  }
+ ]
+}
