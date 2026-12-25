@@ -1,177 +1,234 @@
 line,number,in_master,context
 14,0.05,True,}{0.9}\renewcommand{\bottomfraction}{0.7}\renewcommand{\textfraction}{0.05}
-192,0.95,True,\includegraphics[width=0.95\textwidth]{figs/fig_waterfall
-243,0.043,True," each modality is removed from the full input set: clinical variables 0.043, expression 0.013, report 0.0"
-243,0.013,True,"removed from the full input set: clinical variables 0.043, expression 0.013, report 0.011, while removing"
-243,0.011,True,"he full input set: clinical variables 0.043, expression 0.013, report 0.011, while removing the alteratio"
-243,0.008,True,"on 0.013, report 0.011, while removing the alterations improves it by 0.008. Thousands of sparse binary c"
-245,0.011,True,"The report gain is the same in both model classes, about 0.011 to 0.015 on every split, incl"
-245,0.015,True,"The report gain is the same in both model classes, about 0.011 to 0.015 on every split, including sit"
-245,0.012,True,"ch has no report, retraining with and without the report changes C by 0.012, a reminder that single-cohor"
-290,0.02,True,r-cohort baselines alone would credit the architecture with a gain of 0.02--0.03 C that is mostly due to
-290,0.03,True,rt baselines alone would credit the architecture with a gain of 0.02--0.03 C that is mostly due to joint
-290,0.527,True,e to joint training. The Cox model with age and stage is low in CESC (0.527) and HNSC (0.594); stage is c
-290,0.594,True,"ng. The Cox model with age and stage is low in CESC (0.527) and HNSC (0.594); stage is coded ordinally, a"
-313,0.005,True," cohort adapters and the curated gene sets each change C by less than 0.005, and none significantly (Tabl"
-313,0.696,True,"en MLP and one token per modality, even have slightly higher inner C (0.696 and 0.698 vs 0.694).\label{se"
-313,0.698,True," one token per modality, even have slightly higher inner C (0.696 and 0.698 vs 0.694).\label{sec:ablation"
-313,0.694,True,"n per modality, even have slightly higher inner C (0.696 and 0.698 vs 0.694).\label{sec:ablations}"
-341,0.82,True,\resizebox{0.82\textwidth}{!}{\begin{tabular}
-372,0.010,True,e network's advantage over the four-modality ridge model is between $+0.010$ and $+0.017$ on the four oth
-372,0.017,True,"dvantage over the four-modality ridge model is between $+0.010$ and $+0.017$ on the four other splits, wh"
-372,0.002,True,s difference with the ridge model without alterations stays between $+0.002$ and $+0.004$ and is never si
-372,0.004,True,with the ridge model without alterations stays between $+0.002$ and $+0.004$ and is never significant. On
-396,0.82,True,\resizebox{0.82\textwidth}{!}{\begin{tabular}
-408,0.637,True,"ls trained on TCGA-BRCA alone (a network trained on TCGA-BRCA reaches 0.637), so joint training is what t"
-408,0.786,False,"od-ratio $\chi^2=99.4$, adjusted hazard ratio 1.99 per SD, 5-year AUC 0.786 vs 0.732). Absolute risks nee"
-408,0.732,True,"$\chi^2=99.4$, adjusted hazard ratio 1.99 per SD, 5-year AUC 0.786 vs 0.732). Absolute risks need local r"
-408,0.98,True,"year observed-to-expected ratio 1.21 when transported from TCGA-BRCA, 0.98 after recalibration). With re"
-412,0.95,True,\includegraphics[width=0.95\textwidth]{figs/fig_calibrati
-474,0.011,True,eave missing. The architecture gain depended on the comparator: about 0.011 against a ridge model forced 
-474,0.002,True,"model forced to use thousands of sparse alteration columns, and about 0.002 to 0.005 once the ridge model"
-474,0.005,True,"ced to use thousands of sparse alteration columns, and about 0.002 to 0.005 once the ridge model, like th"
-476,0.01,True,\textbf{Size of the effects.} Differences of 0.01 C rarely change the assignmen
-480,0.750,True,"stage, grade and receptor status are strong, and clinical Cox models (0.750 and 0.777) are close to the n"
-480,0.777,True,"de and receptor status are strong, and clinical Cox models (0.750 and 0.777) are close to the network (0."
-480,0.764,True,", and clinical Cox models (0.750 and 0.777) are close to the network (0.764 and 0.773). OV is the hardest"
-480,0.773,True,ical Cox models (0.750 and 0.777) are close to the network (0.764 and 0.773). OV is the hardest cohort (C
-480,0.534,True,to the network (0.764 and 0.773). OV is the hardest cohort (C between 0.534 and 0.632): only 200 patients
-480,0.632,True,work (0.764 and 0.773). OV is the hardest cohort (C between 0.534 and 0.632): only 200 patients have all 
-492,0.01,True,"\item With 64--208 events per cohort, single-cohort differences of 0.01 C are within retraining noise"
-497,0.01,True,lped a ridge model at least as much. The pathology report added about 0.01 in C-index to both model clas
-497,0.002,True,"the uninformative alterations, the network's architecture added about 0.002 to 0.005. Multimodal survival"
-497,0.005,True,"ormative alterations, the network's architecture added about 0.002 to 0.005. Multimodal survival models s"
-502,0.682,True,"ohort conditioning} (12 cohorts, no report): cohort adapters (inner C 0.682) were preferred to no conditi"
-502,0.680,True,"): cohort adapters (inner C 0.682) were preferred to no conditioning (0.680), to clinical conditioning wi"
-502,0.667,True," to no conditioning (0.680), to clinical conditioning with an offset (0.667) and to both (0.666). On the "
-502,0.666,True,"(0.680), to clinical conditioning with an offset (0.667) and to both (0.666). On the test folds the adapt"
-502,0.003,True,667) and to both (0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no co
-502,0.002,True,o both (0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning
-502,0.007,True,0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0
-502,0.012,True,ters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical
-502,0.001,True,tribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical conditi
-502,0.022,True, $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical conditioning; 
-502,0.679,True,g; on METABRIC the networks with and without adapters are equivalent (0.679 for OS). Per-cohort fine-tuni
-502,0.0003,True,"for OS). Per-cohort fine-tuning of the pooled network adds nothing ($+0.0003$ for OS, $+0.002$ for DSS). \"
-502,0.002,True,"t fine-tuning of the pooled network adds nothing ($+0.0003$ for OS, $+0.002$ for DSS). \textbf{Training t"
-502,0.6816,True,training on 33 types or on the 12 evaluated cohorts was tied (inner C 0.6816 vs 0.6815); the 33-type model
-502,0.6815,True,n 33 types or on the 12 evaluated cohorts was tied (inner C 0.6816 vs 0.6815); the 33-type model was kept 
-502,0.6937,True,"ers every TCGA type. \textbf{Report representation:} R1 + R2 (inner C 0.6937) was compared with R1 only, R"
-502,0.6949,False,cific rule-based fields (R1x). R1 + R1x + R2 had the highest inner C (0.6949); R1 + R2 was retained for pa
-502,0.001,True,"oice not made by inner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no r"
-502,0.004,True,"ade by inner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no representat"
-502,0.006,True,"nner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no representation diff"
-502,0.004,True,"04$; 0.006]), and no representation differs from R1 + R2 by more than 0.004. PubMedBERT embeddings do not"
-502,0.001,True,ings do not add to the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 +
-502,0.005,True,t add to the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBER
-502,0.006,True, the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 
-502,0.002,True,vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
-502,0.002,True,.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
-502,0.006,True,-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
-504,0.657,True,"e cohort at a time (three modalities, no report), the network reaches 0.657. Other per-cohort non-linear "
-504,0.643,True,"cohort non-linear models are lower or similar: random survival forest 0.643, DeepSurv 0.625, a pathway-sp"
-504,0.625,True,"r models are lower or similar: random survival forest 0.643, DeepSurv 0.625, a pathway-sparse network 0.6"
-504,0.662,True,"andom survival forest 0.643, DeepSurv 0.625, a pathway-sparse network 0.662 and an unweighted multimodal "
-504,0.612,True,pathway-sparse network 0.662 and an unweighted multimodal Transformer 0.612. These models compared two to
-519,0.20,True,1$^*$ & 32 & 1 & 0.20 & 0.10 & 1.0e$-$3 & 1.0e$-$3 
-519,0.10,True,1$^*$ & 32 & 1 & 0.20 & 0.10 & 1.0e$-$3 & 1.0e$-$3 & 256 &
-520,0.30,False,2$^*$ & 64 & 1 & 0.30 & 0.20 & 1.0e$-$2 & 5.0e$-$4 
-520,0.20,True,2$^*$ & 64 & 1 & 0.30 & 0.20 & 1.0e$-$2 & 5.0e$-$4 & 256 &
-521,0.21,True,3 & 128 & 2 & 0.21 & 0.01 & 1.1e$-$4 & 1.6e$-$3 
-521,0.01,True,3 & 128 & 2 & 0.21 & 0.01 & 1.1e$-$4 & 1.6e$-$3 & 256 &
-522,0.39,False,4 & 64 & 2 & 0.39 & 0.16 & 6.4e$-$2 & 1.6e$-$3 
-522,0.16,True,4 & 64 & 2 & 0.39 & 0.16 & 6.4e$-$2 & 1.6e$-$3 & 512 &
-523,0.11,True,5 & 32 & 3 & 0.11 & 0.22 & 3.4e$-$4 & 1.9e$-$3 
-523,0.22,False,5 & 32 & 3 & 0.11 & 0.22 & 3.4e$-$4 & 1.9e$-$3 & 128 &
-524,0.27,False,6 & 16 & 1 & 0.27 & 0.01 & 2.4e$-$4 & 9.8e$-$4 
-524,0.01,True,6 & 16 & 1 & 0.27 & 0.01 & 2.4e$-$4 & 9.8e$-$4 & 256 &
-525,0.25,False,7 & 32 & 2 & 0.25 & 0.30 & 8.8e$-$2 & 1.0e$-$3 
-525,0.30,False,7 & 32 & 2 & 0.25 & 0.30 & 8.8e$-$2 & 1.0e$-$3 & 512 &
-526,0.26,False,8 & 128 & 3 & 0.26 & 0.04 & 1.5e$-$2 & 6.0e$-$4 
-526,0.04,True,8 & 128 & 3 & 0.26 & 0.04 & 1.5e$-$2 & 6.0e$-$4 & 256 &
-527,0.46,False,9 & 32 & 2 & 0.46 & 0.28 & 1.2e$-$3 & 7.0e$-$4 
-527,0.28,False,9 & 32 & 2 & 0.46 & 0.28 & 1.2e$-$3 & 7.0e$-$4 & 128 &
-528,0.24,False,10 & 64 & 2 & 0.24 & 0.12 & 4.7e$-$2 & 2.2e$-$4 
-528,0.12,True,10 & 64 & 2 & 0.24 & 0.12 & 4.7e$-$2 & 2.2e$-$4 & 512 &
-544,0.696,True,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.7
-544,0.690,True,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.7
-544,0.680,True,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
-544,0.676,True,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
-544,0.724,True,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
-544,0.722,False,Network (published) & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
-545,0.701,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.7"
-545,0.695,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.7"
-545,0.683,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
-545,0.678,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
-545,0.727,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
-545,0.724,True,"(input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
-546,0.685,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.7
-546,0.679,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.7
-546,0.669,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
-546,0.664,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
-546,0.709,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
-546,0.708,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
-547,0.688,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.7"
-547,0.681,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.7"
-547,0.675,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
-547,0.670,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
-547,0.719,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
-547,0.716,True,"oled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
-548,0.696,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.7
-548,0.690,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.7
-548,0.680,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
-548,0.677,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
-548,0.725,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
-548,0.724,True,d ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
-549,0.677,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.7
-549,0.670,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.7
-549,0.666,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
-549,0.659,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
-549,0.709,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
-549,0.704,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
-550,0.671,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.6
-550,0.664,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.688 & 0.6
-550,0.653,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.688 & 0.688\\
-550,0.647,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.688 & 0.688\\
-550,0.688,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.688 & 0.688\\
-550,0.688,True,CoxNet (per cohort) & 0.671 & 0.664 & 0.653 & 0.647 & 0.688 & 0.688\\
-556,0.01,True," report, show the size of retraining noise for a single cohort (about 0.01). Single-cohort differences o"
-556,0.01,True, noise for a single cohort (about 0.01). Single-cohort differences of 0.01--0.02 in either direction are
-556,0.02,True, for a single cohort (about 0.01). Single-cohort differences of 0.01--0.02 in either direction are frequ
-575,0.95,True,"s not associated with OS after adjustment for age and stage (HR 1.06 [0.95; 1.18]), the missingness patt"
-575,0.510,True,", the missingness pattern alone has almost no discriminative value (C 0.510), and including incomplete pa"
-575,0.001,True,d including incomplete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 
-575,0.006,True,g incomplete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624).
-575,0.004,True,lete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This ne
-575,0.631,True,ts does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This network reach
-575,0.624,True,ot improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This network reaches \CMiss
-578,0.99,False, nodal status are extracted with precision and recall of about 0.8 to 0.99 where the rule returns a valu
-578,0.12,True, to 84\% of the patients). The margin rule is not reliable (precision 0.12--0.18): it matches ``uninvolv
-578,0.18,True,\% of the patients). The margin rule is not reliable (precision 0.12--0.18): it matches ``uninvolved'' a
-578,0.000,True,"from the report of the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the re"
-578,0.002,True,"eport of the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the report resul"
-578,0.002,True," the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the report results do no"
-595,0.6988,True,lementations of Harrell's C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.
-595,0.6987,True,ns of Harrell's C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; netw
-595,0.6936,True,s C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; network without re
-595,0.6940,True,agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; network without report 0.688
-595,0.6856,True," 0.68831 vs 0.68825, identical at four decimals; ridge without report 0.6856 vs 0.6858). The two cohorts h"
-595,0.6858,True,"s 0.68825, identical at four decimals; ridge without report 0.6856 vs 0.6858). The two cohorts have distin"
-595,0.597,True,"inct patients (400 and 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739"
-595,0.788,True,"ents (400 and 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and pe"
-595,0.639,True,"d 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and permuting the "
-595,0.739,True,"istinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and permuting the BLCA risk"
-595,0.50,True," to 0.739), and permuting the BLCA risks within folds brings its C to 0.50. The DSS coincidence concerns"
-595,0.6775,True,"DSS coincidence concerns the per-cohort Cox model with age and stage (0.6775 vs 0.6766), which is fitted s"
-595,0.6766,True,"dence concerns the per-cohort Cox model with age and stage (0.6775 vs 0.6766), which is fitted separately "
-595,0.696,True,"e other outer-fold seeds the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0"
-595,0.700,True,"uter-fold seeds the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). Th"
-595,0.704,True,"the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). The two cohorts si"
-595,0.693,True,"idence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). The two cohorts simply have"
-595,0.011,True,"ndices: over all models, half of the BLCA--LUAD differences are below 0.011."
-597,0.615,True,"iled, returning constant risks in three of the five BRCA DSS folds (C 0.615, against 0.763 for the ridge "
-597,0.763,True," constant risks in three of the five BRCA DSS folds (C 0.615, against 0.763 for the ridge clinical Cox). "
-597,0.756,True,".1 for the clinical columns, which removes the failed fits (BRCA DSS: 0.756). Nine of the 360 outer-fold "
-597,0.671,True, a divergent fit. The replacement raises the mean OS C of CoxNet from 0.671 to \Ccoxnet{} and lowers the 
-597,0.013,True,net$; the comparison with the best per-cohort baseline changes from $+0.013$ ($p=0.056$) to $\dHone$ ($p=
-597,0.056,False,omparison with the best per-cohort baseline changes from $+0.013$ ($p=0.056$) to $\dHone$ ($p=\pHone$).
+40,0.030,True, ($\dHthree$ for the network on the main split; for the ridge model $+0.030$ over four repetitions of the
+40,0.026,True,ge model $+0.030$ over four repetitions of the cross-validation and $+0.026$ on held-out sites). The path
+40,0.01,True,ion and $+0.026$ on held-out sites). The pathology report added about 0.01 to both model classes; this g
+139,0.017,True,t baselines without report features and the original penalty grids ($+0.017$ [0.004; 0.032]); the protoco
+139,0.004,True,nes without report features and the original penalty grids ($+0.017$ [0.004; 0.032]); the protocol of the
+139,0.032,True,hout report features and the original penalty grids ($+0.017$ [0.004; 0.032]); the protocol of the report
+167,0.95,True,\includegraphics[width=0.95\textwidth]{figs/fig_waterfall
+194,0.022,True,"grouped folds: with the same three modalities the gain lies between $+0.022$ and $+0.036$ on every split,"
+194,0.036,True,": with the same three modalities the gain lies between $+0.022$ and $+0.036$ on every split, $+0.030$ [0."
+194,0.030,True,"alities the gain lies between $+0.022$ and $+0.036$ on every split, $+0.030$ [0.012; 0.048] over the four"
+194,0.012,True,"the gain lies between $+0.022$ and $+0.036$ on every split, $+0.030$ [0.012; 0.048] over the four seeds ("
+194,0.048,False,"n lies between $+0.022$ and $+0.036$ on every split, $+0.030$ [0.012; 0.048] over the four seeds (correct"
+194,0.002,True,"plit, $+0.030$ [0.012; 0.048] over the four seeds (corrected test, $p=0.002$) and $+0.026$ [0.007; 0.044]"
+194,0.026,True," [0.012; 0.048] over the four seeds (corrected test, $p=0.002$) and $+0.026$ [0.007; 0.044] on folds that"
+194,0.007,True," 0.048] over the four seeds (corrected test, $p=0.002$) and $+0.026$ [0.007; 0.044] on folds that hold ou"
+194,0.044,True," over the four seeds (corrected test, $p=0.002$) and $+0.026$ [0.007; 0.044] on folds that hold out whole"
+207,0.030,True,CohortLinNorep & \CPoolLinTwelve & $\dPoolLinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0
+207,0.012,True,nNorep & \CPoolLinTwelve & $\dPoolLinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0
+207,0.048,False,& \CPoolLinTwelve & $\dPoolLinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0.007; 0
+207,0.002,True,inTwelve & $\dPoolLinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0.007; 0.044]\\
+207,0.026,True, $\dPoolLinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0.007; 0.044]\\
+207,0.007,True,LinSame$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0.007; 0.044]\\
+207,0.044,True,$ \ciPoolLinSame & $+0.030$ [0.012; 0.048] & 0.002 & $+0.026$ [0.007; 0.044]\\
+208,0.025,True,ltNorep & \CPoolLinNoaltTwelve & $\dPoolLinNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0
+208,0.008,True,& \CPoolLinNoaltTwelve & $\dPoolLinNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0
+208,0.041,True,lLinNoaltTwelve & $\dPoolLinNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0.012; 0
+208,0.005,True,Twelve & $\dPoolLinNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0.012; 0.046]\\
+208,0.029,True,\dPoolLinNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0.012; 0.046]\\
+208,0.012,True,nNoalt$ \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0.012; 0.046]\\
+208,0.046,False, \ciPoolLinNoalt & $+0.025$ [0.008; 0.041] & 0.005 & $+0.029$ [0.012; 0.046]\\
+210,0.007,True,) & \CPerCohortClin & \CPoolClinTwelve & $\dPoolClin$ \ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015]
+210,0.002,True,\CPoolClinTwelve & $\dPoolClin$ \ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.
+210,0.015,True,linTwelve & $\dPoolClin$ \ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.004; 0.
+210,0.14,True, & $\dPoolClin$ \ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.004; 0.029]\\
+210,0.016,True,lClin$ \ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.004; 0.029]\\
+210,0.004,True,ciPoolClin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.004; 0.029]\\
+210,0.029,True,lin & $+0.007$ [\ensuremath{-}0.002; 0.015] & 0.14 & $+0.016$ [0.004; 0.029]\\
+218,0.043,True," each modality is removed from the full input set: clinical variables 0.043, expression 0.013, report 0.0"
+218,0.013,True,"removed from the full input set: clinical variables 0.043, expression 0.013, report 0.011, while removing"
+218,0.011,True,"he full input set: clinical variables 0.043, expression 0.013, report 0.011, while removing the alteratio"
+218,0.008,True,"on 0.013, report 0.011, while removing the alterations improves it by 0.008. Thousands of sparse binary c"
+220,0.007,True,"The report gain is similar in both model classes, between 0.007 and 0.015 on every split, inc"
+220,0.015,True,"The report gain is similar in both model classes, between 0.007 and 0.015 on every split, including sit"
+220,0.012,True,"ch has no report, retraining with and without the report changes C by 0.012, a reminder that single-cohor"
+237,0.705,True,31).} Adding further structured clinical fields raised the network to 0.705 on the main split ($+0.009$ [
+237,0.009,True,"ured clinical fields raised the network to 0.705 on the main split ($+0.009$ [0.003; 0.016]), where the r"
+237,0.003,True,"nical fields raised the network to 0.705 on the main split ($+0.009$ [0.003; 0.016]), where the ridge mod"
+237,0.016,True,"ields raised the network to 0.705 on the main split ($+0.009$ [0.003; 0.016]), where the ridge model with"
+237,0.704,True,where the ridge model without alterations with the same block reached 0.704. On the untouched seed-31 spl
+237,0.0055,True,me block reached 0.704. On the untouched seed-31 split the gain was $+0.0055$ [$-0.0005$; 0.0120] ($p=0.09
+237,0.0005,True,"ached 0.704. On the untouched seed-31 split the gain was $+0.0055$ [$-0.0005$; 0.0120] ($p=0.094$), so the"
+237,0.0120,True,"04. On the untouched seed-31 split the gain was $+0.0055$ [$-0.0005$; 0.0120] ($p=0.094$), so the pre-spec"
+237,0.094,True,"ntouched seed-31 split the gain was $+0.0055$ [$-0.0005$; 0.0120] ($p=0.094$), so the pre-specified hypot"
+242,0.02,True,r-cohort baselines alone would credit the architecture with a gain of 0.02--0.03 C that is mostly due to
+242,0.03,True,rt baselines alone would credit the architecture with a gain of 0.02--0.03 C that is mostly due to joint
+242,0.527,True,e to joint training. The Cox model with age and stage is low in CESC (0.527) and HNSC (0.594); stage is c
+242,0.594,True,"ng. The Cox model with age and stage is low in CESC (0.527) and HNSC (0.594); stage is coded ordinally, a"
+246,0.005,True," cohort adapters and the curated gene sets each change C by less than 0.005, and none significantly (Tabl"
+246,0.695,True," variants, Cox loss only, a per-token MLP and one token per modality (0.695, 0.696 and 0.698 vs 0.694; Ap"
+246,0.696,True,"ts, Cox loss only, a per-token MLP and one token per modality (0.695, 0.696 and 0.698 vs 0.694; Appendix~"
+246,0.698,True,"ss only, a per-token MLP and one token per modality (0.695, 0.696 and 0.698 vs 0.694; Appendix~\ref{sec:v"
+246,0.694,True,"a per-token MLP and one token per modality (0.695, 0.696 and 0.698 vs 0.694; Appendix~\ref{sec:variants})"
+269,0.010,True,e network's advantage over the four-modality ridge model is between $+0.010$ and $+0.017$ on the four oth
+269,0.017,True,"dvantage over the four-modality ridge model is between $+0.010$ and $+0.017$ on the four other splits, wh"
+269,0.002,True,s difference with the ridge model without alterations stays between $+0.002$ and $+0.004$ and is never si
+269,0.004,True,with the ridge model without alterations stays between $+0.002$ and $+0.004$ and is never significant. On
+274,0.000,True,"{tab:external}); the paired difference, network $-$ ridge model, is $-0.000$ [$-0.007$; 0.006] for OS and"
+274,0.007,True,"nal}); the paired difference, network $-$ ridge model, is $-0.000$ [$-0.007$; 0.006] for OS and $+0.003$ "
+274,0.006,True,"he paired difference, network $-$ ridge model, is $-0.000$ [$-0.007$; 0.006] for OS and $+0.003$ [$-0.006"
+274,0.003,True,", network $-$ ridge model, is $-0.000$ [$-0.007$; 0.006] for OS and $+0.003$ [$-0.006$; 0.012] for DSS (p"
+274,0.006,True,"$-$ ridge model, is $-0.000$ [$-0.007$; 0.006] for OS and $+0.003$ [$-0.006$; 0.012] for DSS (patient boo"
+274,0.012,True,"e model, is $-0.000$ [$-0.007$; 0.006] for OS and $+0.003$ [$-0.006$; 0.012] for DSS (patient bootstrap);"
+274,0.637,True,"ls trained on TCGA-BRCA alone (a network trained on TCGA-BRCA reaches 0.637), so training on more cohorts"
+274,0.786,False,"od-ratio $\chi^2=99.4$, adjusted hazard ratio 1.99 per SD, 5-year AUC 0.786 vs 0.732). Absolute risks nee"
+274,0.732,True,"$\chi^2=99.4$, adjusted hazard ratio 1.99 per SD, 5-year AUC 0.786 vs 0.732). Absolute risks need local r"
+274,0.98,True,"year observed-to-expected ratio 1.21 when transported from TCGA-BRCA, 0.98 after recalibration). With re"
+278,0.95,True,\includegraphics[width=0.95\textwidth]{figs/fig_calibrati
+302,0.011,True,eave missing. The architecture gain depended on the comparator: about 0.011 against a ridge model forced 
+302,0.002,True,"model forced to use thousands of sparse alteration columns, and about 0.002 to 0.005 once the ridge model"
+302,0.005,True,"ced to use thousands of sparse alteration columns, and about 0.002 to 0.005 once the ridge model, like th"
+304,0.01,True,\textbf{Size of the effects.} Differences of 0.01 C rarely change the assignmen
+308,0.750,True,"stage, grade and receptor status are strong, and clinical Cox models (0.750 and 0.777) are close to the n"
+308,0.777,True,"de and receptor status are strong, and clinical Cox models (0.750 and 0.777) are close to the network (0."
+308,0.764,True,", and clinical Cox models (0.750 and 0.777) are close to the network (0.764 and 0.773). OV is the hardest"
+308,0.773,True,ical Cox models (0.750 and 0.777) are close to the network (0.764 and 0.773). OV is the hardest cohort (C
+308,0.534,True,to the network (0.764 and 0.773). OV is the hardest cohort (C between 0.534 and 0.632): only 200 patients
+308,0.632,True,work (0.764 and 0.773). OV is the hardest cohort (C between 0.534 and 0.632): only 200 patients have all 
+321,0.01,True,"\item With 64--208 events per cohort, single-cohort differences of 0.01 C are within retraining noise"
+326,0.01,True,lped a ridge model at least as much. The pathology report added about 0.01 in C-index to both model clas
+326,0.002,True,"the uninformative alterations, the network's architecture added about 0.002 to 0.005. Multimodal survival"
+326,0.005,True,"ormative alterations, the network's architecture added about 0.002 to 0.005. Multimodal survival models s"
+331,0.6952,True,"C would have preferred three simpler variants: Cox loss only (inner C 0.6952), a per-token MLP (0.6964) an"
+331,0.6964,False,"ee simpler variants: Cox loss only (inner C 0.6952), a per-token MLP (0.6964) and one token per omics moda"
+331,0.6982,True,"C 0.6952), a per-token MLP (0.6964) and one token per omics modality (0.6982), against 0.6937 for the refe"
+331,0.6937,True,"token MLP (0.6964) and one token per omics modality (0.6982), against 0.6937 for the reference network; th"
+331,0.698,True,"6937 for the reference network; their test C is also slightly higher (0.698--0.700), by at most 0.004. Th"
+331,0.700,True,"r the reference network; their test C is also slightly higher (0.698--0.700), by at most 0.004. The other"
+331,0.004,True,"work; their test C is also slightly higher (0.698--0.700), by at most 0.004. The other design choices bel"
+331,0.682,True,"ohort conditioning} (12 cohorts, no report): cohort adapters (inner C 0.682) were preferred to no conditi"
+331,0.680,True,"): cohort adapters (inner C 0.682) were preferred to no conditioning (0.680), to clinical conditioning wi"
+331,0.667,True," to no conditioning (0.680), to clinical conditioning with an offset (0.667) and to both (0.666). On the "
+331,0.666,True,"(0.680), to clinical conditioning with an offset (0.667) and to both (0.666). On the test folds the adapt"
+331,0.003,True,667) and to both (0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no co
+331,0.002,True,o both (0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning
+331,0.007,True,0.666). On the test folds the adapters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0
+331,0.012,True,ters contribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical
+331,0.001,True,tribute $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical conditi
+331,0.022,True, $+0.003$ [$-0.002$; 0.007] over no conditioning and $+0.012$ [0.001; 0.022] over clinical conditioning; 
+331,0.679,True,g; on METABRIC the networks with and without adapters are equivalent (0.679 for OS). Per-cohort fine-tuni
+331,0.0003,True,"for OS). Per-cohort fine-tuning of the pooled network adds nothing ($+0.0003$ for OS, $+0.002$ for DSS). \"
+331,0.002,True,"t fine-tuning of the pooled network adds nothing ($+0.0003$ for OS, $+0.002$ for DSS). \textbf{Training t"
+331,0.6816,True,training on 33 types or on the 12 evaluated cohorts was tied (inner C 0.6816 vs 0.6815); the 33-type model
+331,0.6815,True,n 33 types or on the 12 evaluated cohorts was tied (inner C 0.6816 vs 0.6815); the 33-type model was kept 
+331,0.6937,True,"ers every TCGA type. \textbf{Report representation:} R1 + R2 (inner C 0.6937) was compared with R1 only, R"
+331,0.6949,False,cific rule-based fields (R1x). R1 + R1x + R2 had the highest inner C (0.6949); R1 + R2 was retained for pa
+331,0.001,True,"oice not made by inner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no r"
+331,0.004,True,"ade by inner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no representat"
+331,0.006,True,"nner C. The two are equivalent on the test folds ($+0.001$ [$-0.004$; 0.006]), and no representation diff"
+331,0.004,True,"04$; 0.006]), and no representation differs from R1 + R2 by more than 0.004. PubMedBERT embeddings do not"
+331,0.001,True,ings do not add to the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 +
+331,0.005,True,t add to the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBER
+331,0.006,True, the rule-based variables (R1 + PubMedBERT vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 
+331,0.002,True,vs R1: $+0.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
+331,0.002,True,.001$ [$-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
+331,0.006,True,-0.005$; 0.006]; R1 + R2 + PubMedBERT vs R1 + R2: $+0.002$ [$-0.002$; 0.006]).
+333,0.657,True,"e cohort at a time (three modalities, no report), the network reaches 0.657. Other per-cohort non-linear "
+333,0.643,True,"cohort non-linear models are lower or similar: random survival forest 0.643, DeepSurv 0.625, a pathway-sp"
+333,0.625,True,"r models are lower or similar: random survival forest 0.643, DeepSurv 0.625, a pathway-sparse network 0.6"
+333,0.662,True,"andom survival forest 0.643, DeepSurv 0.625, a pathway-sparse network 0.662 and an unweighted multimodal "
+333,0.612,True,pathway-sparse network 0.662 and an unweighted multimodal Transformer 0.612. These models compared two to
+348,0.20,True,1$^*$ & 32 & 1 & 0.20 & 0.10 & 1.0e$-$3 & 1.0e$-$3 
+348,0.10,True,1$^*$ & 32 & 1 & 0.20 & 0.10 & 1.0e$-$3 & 1.0e$-$3 & 256 &
+349,0.30,False,2$^*$ & 64 & 1 & 0.30 & 0.20 & 1.0e$-$2 & 5.0e$-$4 
+349,0.20,True,2$^*$ & 64 & 1 & 0.30 & 0.20 & 1.0e$-$2 & 5.0e$-$4 & 256 &
+350,0.21,True,3 & 128 & 2 & 0.21 & 0.01 & 1.1e$-$4 & 1.6e$-$3 
+350,0.01,True,3 & 128 & 2 & 0.21 & 0.01 & 1.1e$-$4 & 1.6e$-$3 & 256 &
+351,0.39,False,4 & 64 & 2 & 0.39 & 0.16 & 6.4e$-$2 & 1.6e$-$3 
+351,0.16,True,4 & 64 & 2 & 0.39 & 0.16 & 6.4e$-$2 & 1.6e$-$3 & 512 &
+352,0.11,True,5 & 32 & 3 & 0.11 & 0.22 & 3.4e$-$4 & 1.9e$-$3 
+352,0.22,False,5 & 32 & 3 & 0.11 & 0.22 & 3.4e$-$4 & 1.9e$-$3 & 128 &
+353,0.27,False,6 & 16 & 1 & 0.27 & 0.01 & 2.4e$-$4 & 9.8e$-$4 
+353,0.01,True,6 & 16 & 1 & 0.27 & 0.01 & 2.4e$-$4 & 9.8e$-$4 & 256 &
+354,0.25,False,7 & 32 & 2 & 0.25 & 0.30 & 8.8e$-$2 & 1.0e$-$3 
+354,0.30,False,7 & 32 & 2 & 0.25 & 0.30 & 8.8e$-$2 & 1.0e$-$3 & 512 &
+355,0.26,False,8 & 128 & 3 & 0.26 & 0.04 & 1.5e$-$2 & 6.0e$-$4 
+355,0.04,True,8 & 128 & 3 & 0.26 & 0.04 & 1.5e$-$2 & 6.0e$-$4 & 256 &
+356,0.46,False,9 & 32 & 2 & 0.46 & 0.28 & 1.2e$-$3 & 7.0e$-$4 
+356,0.28,False,9 & 32 & 2 & 0.46 & 0.28 & 1.2e$-$3 & 7.0e$-$4 & 128 &
+357,0.24,False,10 & 64 & 2 & 0.24 & 0.12 & 4.7e$-$2 & 2.2e$-$4 
+357,0.12,True,10 & 64 & 2 & 0.24 & 0.12 & 4.7e$-$2 & 2.2e$-$4 & 512 &
+373,0.696,True,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.7
+373,0.690,True,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.7
+373,0.680,True,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
+373,0.676,True,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
+373,0.724,True,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
+373,0.722,False,Reference network & 0.696 & 0.690 & 0.680 & 0.676 & 0.724 & 0.722\\
+374,0.701,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.7"
+374,0.695,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.7"
+374,0.683,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
+374,0.678,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
+374,0.727,True,"Network (input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
+374,0.724,True,"(input rule, 12 candidates) & 0.701 & 0.695 & 0.683 & 0.678 & 0.727 & 0.724\\"
+375,0.685,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.7
+375,0.679,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.7
+375,0.669,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
+375,0.664,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
+375,0.709,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
+375,0.708,True,Network without report & 0.685 & 0.679 & 0.669 & 0.664 & 0.709 & 0.708\\
+376,0.688,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.7"
+376,0.681,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.7"
+376,0.675,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
+376,0.670,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
+376,0.719,True,"Pooled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
+376,0.716,True,"oled ridge, four modalities & 0.688 & 0.681 & 0.675 & 0.670 & 0.719 & 0.716\\"
+377,0.696,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.7
+377,0.690,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.7
+377,0.680,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
+377,0.677,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
+377,0.725,True,Pooled ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
+377,0.724,True,d ridge without alterations & 0.696 & 0.690 & 0.680 & 0.677 & 0.725 & 0.724\\
+378,0.677,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.7
+378,0.670,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.7
+378,0.666,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
+378,0.659,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
+378,0.709,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
+378,0.704,True,Pooled ridge without report & 0.677 & 0.670 & 0.666 & 0.659 & 0.709 & 0.704\\
+379,0.674,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.6
+379,0.666,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.691 & 0.6
+379,0.657,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.691 & 0.690\\
+379,0.650,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.691 & 0.690\\
+379,0.691,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.691 & 0.690\\
+379,0.690,True,CoxNet (per cohort) & 0.674 & 0.666 & 0.657 & 0.650 & 0.691 & 0.690\\
+385,0.01,True," report, show the size of retraining noise for a single cohort (about 0.01). Single-cohort differences o"
+385,0.01,True, noise for a single cohort (about 0.01). Single-cohort differences of 0.01--0.02 in either direction are
+385,0.02,True, for a single cohort (about 0.01). Single-cohort differences of 0.01--0.02 in either direction are frequ
+404,0.95,True,"s not associated with OS after adjustment for age and stage (HR 1.06 [0.95; 1.18]), the missingness patt"
+404,0.510,True,", the missingness pattern alone has almost no discriminative value (C 0.510), and including incomplete pa"
+404,0.001,True,d including incomplete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 
+404,0.006,True,g incomplete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624).
+404,0.004,True,lete patients does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This ne
+404,0.631,True,ts does not improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This network reach
+404,0.624,True,ot improve the complete ones ($-0.001$ [$-0.006$; 0.004]; OV 0.631 vs 0.624). This network reaches \CMiss
+407,0.99,False, nodal status are extracted with precision and recall of about 0.8 to 0.99 where the rule returns a valu
+407,0.12,True, to 84\% of the patients). The margin rule is not reliable (precision 0.12--0.18): it matches ``uninvolv
+407,0.18,True,\% of the patients). The margin rule is not reliable (precision 0.12--0.18): it matches ``uninvolved'' a
+407,0.000,True,"from the report of the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the re"
+407,0.002,True,"eport of the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the report resul"
+407,0.002,True," the ridge model without alterations changes C by $-0.000$ [$-0.002$; 0.002], so the report results do no"
+424,0.6988,True,lementations of Harrell's C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.
+424,0.6987,True,ns of Harrell's C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; netw
+424,0.6936,True,s C: they agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; network without re
+424,0.6940,True,agree to four decimals (OS: network 0.6988 vs 0.6987; ridge 0.6936 vs 0.6940; network without report 0.688
+424,0.6856,True," 0.68831 vs 0.68825, identical at four decimals; ridge without report 0.6856 vs 0.6858). The two cohorts h"
+424,0.6858,True,"s 0.68825, identical at four decimals; ridge without report 0.6856 vs 0.6858). The two cohorts have distin"
+424,0.597,True,"inct patients (400 and 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739"
+424,0.788,True,"ents (400 and 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and pe"
+424,0.639,True,"d 490), distinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and permuting the "
+424,0.739,True,"istinct fold-wise values (network, BLCA 0.597 to 0.788; LUAD 0.639 to 0.739), and permuting the BLCA risk"
+424,0.50,True," to 0.739), and permuting the BLCA risks within folds brings its C to 0.50. The DSS coincidence concerns"
+424,0.6775,True,"DSS coincidence concerns the per-cohort Cox model with age and stage (0.6775 vs 0.6766), which is fitted s"
+424,0.6766,True,"dence concerns the per-cohort Cox model with age and stage (0.6775 vs 0.6766), which is fitted separately "
+424,0.696,True,"e other outer-fold seeds the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0"
+424,0.700,True,"uter-fold seeds the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). Th"
+424,0.704,True,"the coincidence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). The two cohorts si"
+424,0.693,True,"idence disappears (network, seed 7: 0.696 vs 0.700; seed 99: 0.704 vs 0.693). The two cohorts simply have"
+424,0.011,True,"ndices: over all models, half of the BLCA--LUAD differences are below 0.011."
+426,0.615,True,"iled, returning constant risks in three of the five BRCA DSS folds (C 0.615, against 0.763 for the ridge "
+426,0.763,True," constant risks in three of the five BRCA DSS folds (C 0.615, against 0.763 for the ridge clinical Cox). "
+426,0.756,True,".1 for the clinical columns, which removes the failed fits (BRCA DSS: 0.756). Nine of the 360 outer-fold "
+426,0.671,True, a divergent fit. The replacement raises the mean OS C of CoxNet from 0.671 to \Ccoxnet{} and lowers the 
+426,0.013,True,net$; the comparison with the best per-cohort baseline changes from $+0.013$ ($p=0.056$) to $\dHone$ ($p=
+426,0.056,False,omparison with the best per-cohort baseline changes from $+0.013$ ($p=0.056$) to $\dHone$ ($p=\pHone$).

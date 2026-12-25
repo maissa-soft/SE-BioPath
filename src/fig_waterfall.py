@@ -52,9 +52,9 @@ for y, lab in [(C("coxnet"), f"per-cohort CoxNet {C('coxnet'):.3f}"), (C("ridge"
     ax.text(3.45 if y < C("ridge") - 0.005 else 2.2, y + 0.0006, lab, fontsize=6.6, color=MUTED, va="bottom", ha="left", linespacing=0.95)
 ax.annotate("", xy=(4.42, C("final")), xytext=(4.42, C("ridge")), arrowprops=dict(arrowstyle="<->", color=INK, lw=0.9))
 ax.plot([0.31, 4.42], [C("final"), C("final")], color=FINAL, lw=0.6, ls=":", zorder=1)
-ax.text(4.48, C("ridge") - 0.0045, f"published network $-$ ridge,\nsame inputs:\n{g('D.H4')['value']:+.3f} " + ci("D.H4"), fontsize=6.3,
+ax.text(4.48, C("ridge") - 0.0045, f"reference network $-$ ridge,\nsame inputs:\n{g('D.H4')['value']:+.3f} " + ci("D.H4"), fontsize=6.3,
         color=INK, va="center", ha="left")
-ax.text(4.48, C("final") + 0.0055, f"published network $-$ ridge,\ninner-selected inputs:\n{g('S.2024.Final vs pooled ridge without alterations')['value']:+.3f} " + ci("S.2024.Final vs pooled ridge without alterations"), fontsize=6.3, color=INK, va="center", ha="left")
+ax.text(4.48, C("final") + 0.0055, f"reference network $-$ ridge,\ninner-selected inputs:\n{g('S.2024.Final vs pooled ridge without alterations')['value']:+.3f} " + ci("S.2024.Final vs pooled ridge without alterations"), fontsize=6.3, color=INK, va="center", ha="left")
 ax.set_xlim(-0.5, 5.25)
 ax.set_xticks(range(len(steps))); ax.set_xticklabels([s[0] for s in steps], fontsize=7.5, color=INK)
 ax.set_ylim(0.62, 0.71); ax.set_ylabel("mean C-index, 12 cohorts (OS)", fontsize=8, color=INK)
