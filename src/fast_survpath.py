@@ -1,6 +1,7 @@
 """Vectorised SurvPath: the per-pathway SNN encoders of the official model (Linear->ELU->AlphaDropout, twice)
 are packed into two batched matmuls over zero-padded inputs. With dropout off the output is identical to the
 official forward (checked in __main__); parameters are initialised from the official modules."""
+import os
 import torch, torch.nn as nn, torch.nn.functional as F
 
 
@@ -40,7 +41,7 @@ class FastSurvPath(nn.Module):
 
 if __name__ == "__main__":
     import sys, time, copy
-    sys.path.insert(0, "/home/claude/ext_code/sp")
+    sys.path.insert(0, os.path.join(os.environ.get("EXT_CODE", "../ext_code"), "sp"))
     from models.model_SurvPath import SurvPath
     torch.manual_seed(0)
     sizes = [196, 188, 71, 41]

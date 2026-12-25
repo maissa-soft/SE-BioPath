@@ -1,7 +1,7 @@
 """Audit of the numbers written literally in the article (not generated): every decimal number of the form 0.xxx
 in article.tex (bibliography excluded) is looked up in results_master.csv (value, lo95, hi95, after rounding to the
 same number of decimals, sign ignored). Output: ../results/report/number_audit.csv and a summary on stdout.
-Usage: python check_numbers.py /home/claude/w/tex/article.tex
+Usage: python check_numbers.py ../article/article.tex
 """
 import re
 import sys

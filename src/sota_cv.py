@@ -17,6 +17,7 @@ Outer folds: StratifiedKFold(5, seed 2024) on the OS event, i.e. the folds of ev
 Usage: python sota_cv.py --model survpath|mcat [--cohorts ...] [--endpoint os|dss]
 Output: ../results/SOTA/<model>/<cohort>.json  (oof_risk, per-fold C)
 """
+import os
 import argparse, json, pickle, sys, time
 from pathlib import Path
 
@@ -25,7 +26,7 @@ from lifelines.utils import concordance_index
 from sklearn.model_selection import StratifiedKFold
 
 TARGETS = ["BRCA", "UCEC", "CESC", "OV", "HNSC", "LUSC", "SKCM", "BLCA", "LUAD", "STAD", "LIHC", "COADREAD"]
-EXT = Path("/home/claude/ext_code")
+EXT = Path(os.environ.get("EXT_CODE", "../ext_code"))
 torch.set_num_threads(1)
 
 
