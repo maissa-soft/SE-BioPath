@@ -32,7 +32,64 @@ from pooled_baselines import N_REP, fit_ridge
 from review2_linear import LAMS, fold_data, setup
 
 ROOT = Path("../results/BENCH")
-MODELS = ["ridge_full", "ridge_noalt", "ridge_norep", "ridge_altpw", "ridge_pw", "ridge_pw_altpw", "block_ridge", "coxboost", "percohort_ridge", "pooled12_norep", "percohort_norep", "pooled12_noalt_norep", "percohort_noalt_norep", "pooled12_clin_norep", "percohort_clin_norep"]
+MODELS = ["ridge_full", "ridge_noalt", "ridge_norep", "ridge_altpw", "ridge_pw", "ridge_pw_altpw", "block_ridge", "coxboost", "percohort_ridge", "pooled12_norep", "percohort_norep", "pooled12_noalt_norep", "percohort_noalt_norep", "pooled12_clin_norep", "percohort_clin_norep",
+          "pooled12_blk_norep", "percohort_blk_norep", "pooled12_blk_noalt_norep", "percohort_blk_noalt_norep",
+          "pooled12_rep", "percohort_rep", "pooled12_noalt_rep", "percohort_noalt_rep",
+          "pooled12_blk_rep", "percohort_blk_rep", "pooled12_blk_noalt_rep", "percohort_blk_noalt_rep",
+          "pooled12_b3_noalt_rep", "percohort_b3_noalt_rep", "pooled12_b3_noalt_r1", "percohort_b3_noalt_r1",
+          "pooled12_b3x_noalt_rep", "percohort_b3x_noalt_rep", "pooled12_b3x_noalt_r1", "percohort_b3x_noalt_r1"]
+# rev40: *_rep = same designs with the report; in the block-penalty versions the report shares the clinical penalty factor
+# (CLINBLK), since R1 holds clinico-pathological fields and R2 the report text.
+# rev38: *_blk_* = same designs with a block penalty: the clinical block gets a penalty factor chosen by inner CV
+# (CLIN_PF, jointly with lambda), as in the per-cohort CoxNet, for the joint and the per-cohort ridge alike.
+CLIN_PF = [1.0, 0.1, 0.01]
+BLK = {"pooled12_blk_norep": "ridge_norep", "percohort_blk_norep": "ridge_norep", "pooled12_blk_noalt_norep": "noalt_norep", "percohort_blk_noalt_norep": "noalt_norep",
+       "pooled12_blk_rep": "ridge_full", "percohort_blk_rep": "ridge_full", "pooled12_blk_noalt_rep": "noalt", "percohort_blk_noalt_rep": "noalt"}
+CLINBLK = ("clin", "rep")
+# rev41: three separate penalty factors (clinical, R1 = rule-based report fields with indicators and report-absent flag,
+# R2 = 64 report text components), chosen by inner C with lambda, identically in the joint and per-cohort regimes.
+B3 = {"pooled12_b3_noalt_rep": "noalt_r1r2", "percohort_b3_noalt_rep": "noalt_r1r2",
+      "pooled12_b3_noalt_r1": "noalt_r1", "percohort_b3_noalt_r1": "noalt_r1"}
+B3_PF = {"clin": [1.0, 0.1], "r1": [1.0, 0.1], "r2": [1.0, 10.0]}
+# rev42: *_b3x_* = same models with the clinical factor grid of the block-penalty models without report (1, 0.1, 0.01)
+B3X_PF = {"clin": [1.0, 0.1, 0.01], "r1": [1.0, 0.1], "r2": [1.0, 10.0]}
+for _k, _v in list(B3.items()): B3[_k.replace("_b3_", "_b3x_")] = _v
+B3_LAMS_JOINT = [0.1, 0.3, 1.0, 3.0]
+import itertools
+def b3_grid(names, m=""):
+    PF = B3X_PF if "_b3x_" in m else B3_PF
+    keys = [n for n in names if n in PF]
+    return [dict(zip(keys, v)) for v in itertools.product(*[PF[k] for k in keys])]
+
+def _pc_b3_task(a):
+    """Per-cohort three-penalty ridge for one cohort; runs in a spawned worker (explicit arguments, no shared state)."""
+    import torch
+    torch.set_num_threads(1)
+    c, Xtr, Xte, widths, names, grid, lams, tc, ec, seed = a
+    mu, sd = Xtr.mean(0), Xtr.std(0) + 1e-6
+    sc0 = np.zeros(len(tc), np.int64)
+    inn = list(StratifiedKFold(3, shuffle=True, random_state=seed + 1).split(ec, ec))
+    Z0 = ((Xtr - mu) / sd).clip(-6, 6)
+    sc = lambda g: np.concatenate([np.full(w, 1 / np.sqrt(g.get(n, 1.0))) for n, w in zip(names, widths)])
+    best = (-1, None, None)
+    for g in grid:
+        Xs = (Z0 * sc(g)).astype(np.float32)
+        for lam in lams:
+            cs = []
+            for itr, iva in inn:
+                bb = fit_ridge(Xs[itr], tc[itr], ec[itr], sc0[itr], lam)
+                try:
+                    cs.append(cindex(tc[iva], Xs[iva] @ bb, ec[iva].astype(bool)))
+                except ZeroDivisionError:
+                    pass
+            if np.mean(cs) > best[0]:
+                best = (float(np.mean(cs)), g, lam)
+    _, g, lam = best
+    Z = lambda M: (((M - mu) / sd).clip(-6, 6) * sc(g)).astype(np.float32)
+    b = fit_ridge(Z(Xtr), tc, ec, sc0, lam)
+    return c, Z(Xte) @ b, dict(lam=lam, pf=g)
+
+
 
 
 def make_blocks(D, meta, n_inst):
@@ -40,13 +97,14 @@ def make_blocks(D, meta, n_inst):
     pw = np.stack([D["expr"][:, ix].mean(1) for ix in meta["expr_sets"]], 1)
     A = D["alt"][:, :-n_inst] if n_inst else D["alt"]; inst = D["alt"][:, -n_inst:] if n_inst else np.zeros((len(A), 0))
     apw = np.stack([A[:, ix].mean(1) for ix in meta["alt_sets"] if len(ix) and ix.max() < A.shape[1]], 1)
-    return dict(clin=clin, rep=rep, pc=D["expr_pc"], pw=pw, alt=D["alt"], altpw=np.concatenate([apw, inst], 1))
+    return dict(clin=clin, rep=rep, r1=rep[:, :19], r2=rep[:, 19:], pc=D["expr_pc"], pw=pw, alt=D["alt"], altpw=np.concatenate([apw, inst], 1))
 
 
 DESIGNS = {"ridge_altpw": ("clin", "rep", "pc", "altpw"), "ridge_pw": ("clin", "rep", "pw"),
            "ridge_pw_altpw": ("clin", "rep", "pw", "altpw"), "block_ridge": ("clin", "rep", "pc", "alt"),
            "noalt": ("clin", "rep", "pc"), "ridge_full": ("clin", "rep", "pc", "alt"), "ridge_noalt": ("clin", "rep", "pc"),
-           "ridge_norep": ("clin", "pc", "alt"), "noalt_norep": ("clin", "pc"), "clin_norep": ("clin",)}
+           "ridge_norep": ("clin", "pc", "alt"), "noalt_norep": ("clin", "pc"), "clin_norep": ("clin",),
+           "noalt_r1r2": ("clin", "r1", "r2", "pc"), "noalt_r1": ("clin", "r1", "pc")}
 
 
 def mean_c(D, risk, idx_by_cohort):
@@ -83,11 +141,25 @@ def coxboost_path(X, t, e, s, offset, steps, pen):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--models", nargs="+", default=MODELS)
     ap.add_argument("--folds", nargs="+", type=int, default=list(range(5)))
-    ap.add_argument("--endpoint", default="os", choices=["os", "dss", "pfs"]); a = ap.parse_args()
+    ap.add_argument("--endpoint", default="os", choices=["os", "dss", "pfs"])
+    # rev30: other outer-fold seeds and folds grouped by tissue source site (as txt33.py --site)
+    ap.add_argument("--fold-seed", type=int, default=P.OUTER_SEED); ap.add_argument("--site", action="store_true")
+    ap.add_argument("--root", default=None); a = ap.parse_args()
     global ROOT
     if a.endpoint != "os":
         ROOT = Path(f"../results/BENCH_{a.endpoint.upper()}")
-    data, jf, folds = setup(endpoint=a.endpoint)
+    if a.root:
+        ROOT = Path(a.root)
+    elif a.site:
+        ROOT = Path("../results/BENCH_SITE")
+    elif a.fold_seed != P.OUTER_SEED:
+        ROOT = Path(f"../results/BENCH_seed{a.fold_seed}")
+    data, jf, folds = setup(endpoint=a.endpoint, fold_seed=a.fold_seed)
+    if a.site:
+        from sklearn.model_selection import StratifiedGroupKFold
+        folds = {c: list(StratifiedGroupKFold(5, shuffle=True, random_state=P.OUTER_SEED).split(
+            data[c]["labels"]["os_event"].values, data[c]["labels"]["os_event"].values,
+            [p[5:7] for p in data[c]["patients"]])) for c in P.TARGETS}
     for f in a.folds:
         todo = [m for m in a.models if not (ROOT / m / f"fold{f}.json").exists()]
         if not todo:
@@ -154,8 +226,9 @@ def main():
                 bb = coxboost_path(Xb.astype(np.float64), t, e, s, Xc @ bc, [kbest], pen)[kbest]
                 risk = {c: Zc(Bte[c]) @ bc + Zb(Bte[c]) @ bb for c in P.TARGETS}
                 info = dict(lam_clin=lamc, steps=kbest, inner=sc.tolist(), n_selected=int((bb != 0).sum()))
-            elif m in ("pooled12_norep", "pooled12_noalt_norep", "pooled12_clin_norep"):
-                dz = DESIGNS[{"pooled12_norep": "ridge_norep", "pooled12_noalt_norep": "noalt_norep", "pooled12_clin_norep": "clin_norep"}[m]]
+            elif m in ("pooled12_norep", "pooled12_noalt_norep", "pooled12_clin_norep", "pooled12_rep", "pooled12_noalt_rep"):
+                dz = DESIGNS[{"pooled12_norep": "ridge_norep", "pooled12_noalt_norep": "noalt_norep", "pooled12_clin_norep": "clin_norep",
+                              "pooled12_rep": "ridge_full", "pooled12_noalt_rep": "noalt"}[m]]
                 # pooled over the 12 evaluated cohorts only (no auxiliary studies), clinical + expression + alterations
                 X = np.concatenate([Btr[n][:n12] for n in dz], 1); mu, sd = X.mean(0), X.std(0) + 1e-6
                 Z = lambda M, mu=mu, sd=sd: ((M - mu) / sd).clip(-6, 6).astype(np.float32)
@@ -170,11 +243,12 @@ def main():
                 lam = LAMS[int(np.argmax(sc))]; b = fit_ridge(Xs, t12, e12, s12, lam)
                 risk = {c: Z(np.concatenate([Bte[c][n] for n in dz], 1)) @ b for c in P.TARGETS}
                 info = dict(lam=lam, inner=sc)
-            elif m in ("percohort_ridge", "percohort_norep", "percohort_noalt_norep", "percohort_clin_norep"):
+            elif m in ("percohort_ridge", "percohort_norep", "percohort_noalt_norep", "percohort_clin_norep", "percohort_rep", "percohort_noalt_rep"):
                 risk = {}; info = {}
                 for c in P.TARGETS:
                     k = P.ALL.index(c); ic = np.where(D12["strata"] == k)[0]
-                    names = DESIGNS[{"percohort_ridge": "noalt", "percohort_norep": "ridge_norep", "percohort_noalt_norep": "noalt_norep", "percohort_clin_norep": "clin_norep"}[m]]
+                    names = DESIGNS[{"percohort_ridge": "noalt", "percohort_norep": "ridge_norep", "percohort_noalt_norep": "noalt_norep", "percohort_clin_norep": "clin_norep",
+                                      "percohort_rep": "ridge_full", "percohort_noalt_rep": "noalt"}[m]]
                     X = np.concatenate([Btr[n][ic] for n in names], 1); mu, sd = X.mean(0), X.std(0) + 1e-6
                     Z = lambda M, mu=mu, sd=sd: ((M - mu) / sd).clip(-6, 6).astype(np.float32)
                     Xs = Z(X); tc, ec = t[ic].astype(np.float32), e[ic].astype(np.float32); sc0 = np.zeros(len(ic), np.int64)
@@ -192,6 +266,85 @@ def main():
                         scs.append(np.mean(cs))
                     lam = lams[int(np.argmax(scs))]; b = fit_ridge(Xs, tc, ec, sc0, lam)
                     risk[c] = Z(np.concatenate([Bte[c][n] for n in names], 1)) @ b; info[c] = lam
+            elif m in ("pooled12_b3_noalt_rep", "pooled12_b3_noalt_r1", "pooled12_b3x_noalt_rep", "pooled12_b3x_noalt_r1"):
+                dz = DESIGNS[B3[m]]
+                X = np.concatenate([Btr[n][:n12] for n in dz], 1); mu, sd = X.mean(0), X.std(0) + 1e-6
+                t12, e12, s12 = t[:n12].astype(np.float32), e[:n12].astype(np.float32), s[:n12]
+                Z0 = ((X - mu) / sd).clip(-6, 6)
+                best = (-1, None, None)
+                for g in b3_grid(dz, m):
+                    scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(g.get(n, 1.0))) for n in dz])
+                    Xs = (Z0 * scale).astype(np.float32)
+                    for lam in B3_LAMS_JOINT:
+                        cs = [mean_c(D12, Xs @ fit_ridge(Xs[itr], t12[itr], e12[itr], s12[itr], lam), by_c(iva)) for itr, iva in inner]
+                        if np.mean(cs) > best[0]:
+                            best = (float(np.mean(cs)), g, lam)
+                _, g, lam = best
+                scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(g.get(n, 1.0))) for n in dz])
+                Z = lambda M, mu=mu, sd=sd, scale=scale: (((M - mu) / sd).clip(-6, 6) * scale).astype(np.float32)
+                b = fit_ridge(Z(X), t12, e12, s12, lam)
+                risk = {c: Z(np.concatenate([Bte[c][n] for n in dz], 1)) @ b for c in P.TARGETS}
+                info = dict(lam=lam, pf=g, inner=best[0])
+            elif m in ("percohort_b3_noalt_rep", "percohort_b3_noalt_r1", "percohort_b3x_noalt_rep", "percohort_b3x_noalt_r1"):
+                risk = {}; info = {}
+                names = DESIGNS[B3[m]]
+                lams = [0.003, 0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30, 100, 300, 1000]
+                tasks = []
+                for c in P.TARGETS:
+                    k = P.ALL.index(c); ic = np.where(D12["strata"] == k)[0]
+                    tasks.append((c, np.concatenate([Btr[n][ic] for n in names], 1), np.concatenate([Bte[c][n] for n in names], 1),
+                                  [Btr[n].shape[1] for n in names], names, b3_grid(names, m), lams,
+                                  t[ic].astype(np.float32), e[ic].astype(np.float32), P.OUTER_SEED))
+                import multiprocessing as _mp
+                with _mp.get_context("spawn").Pool(2) as _pool:
+                    for c, r_, i_ in _pool.map(_pc_b3_task, tasks, chunksize=1):
+                        risk[c] = r_; info[c] = i_
+            elif m in ("pooled12_blk_norep", "pooled12_blk_noalt_norep", "pooled12_blk_rep", "pooled12_blk_noalt_rep"):
+                dz = DESIGNS[BLK[m]]
+                X = np.concatenate([Btr[n][:n12] for n in dz], 1); mu, sd = X.mean(0), X.std(0) + 1e-6
+                t12, e12, s12 = t[:n12].astype(np.float32), e[:n12].astype(np.float32), s[:n12]
+                best = (-1, None, None)
+                for pf in CLIN_PF:
+                    scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(pf) if n in CLINBLK else 1.0) for n in dz])
+                    Xs = (((X - mu) / sd).clip(-6, 6) * scale).astype(np.float32)
+                    for lam in LAMS:
+                        cs = [mean_c(D12, Xs @ fit_ridge(Xs[itr], t12[itr], e12[itr], s12[itr], lam), by_c(iva)) for itr, iva in inner]
+                        if np.mean(cs) > best[0]:
+                            best = (float(np.mean(cs)), pf, lam)
+                _, pf, lam = best
+                scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(pf) if n in CLINBLK else 1.0) for n in dz])
+                Z = lambda M, mu=mu, sd=sd, scale=scale: (((M - mu) / sd).clip(-6, 6) * scale).astype(np.float32)
+                Xs = Z(X); b = fit_ridge(Xs, t12, e12, s12, lam)
+                risk = {c: Z(np.concatenate([Bte[c][n] for n in dz], 1)) @ b for c in P.TARGETS}
+                info = dict(lam=lam, clin_pf=pf, inner=best[0])
+            elif m in ("percohort_blk_norep", "percohort_blk_noalt_norep", "percohort_blk_rep", "percohort_blk_noalt_rep"):
+                risk = {}; info = {}
+                names = DESIGNS[BLK[m]]
+                lams = [0.003, 0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30, 100, 300, 1000]
+                for c in P.TARGETS:
+                    k = P.ALL.index(c); ic = np.where(D12["strata"] == k)[0]
+                    X = np.concatenate([Btr[n][ic] for n in names], 1); mu, sd = X.mean(0), X.std(0) + 1e-6
+                    tc, ec = t[ic].astype(np.float32), e[ic].astype(np.float32); sc0 = np.zeros(len(ic), np.int64)
+                    inn = list(StratifiedKFold(3, shuffle=True, random_state=P.OUTER_SEED + 1).split(ec, ec))
+                    best = (-1, None, None)
+                    for pf in CLIN_PF:
+                        scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(pf) if n in CLINBLK else 1.0) for n in names])
+                        Xs = (((X - mu) / sd).clip(-6, 6) * scale).astype(np.float32)
+                        for lam in lams:
+                            cs = []
+                            for itr, iva in inn:
+                                bb = fit_ridge(Xs[itr], tc[itr], ec[itr], sc0[itr], lam)
+                                try:
+                                    cs.append(cindex(tc[iva], Xs[iva] @ bb, ec[iva].astype(bool)))
+                                except ZeroDivisionError:
+                                    pass
+                            if np.mean(cs) > best[0]:
+                                best = (float(np.mean(cs)), pf, lam)
+                    _, pf, lam = best
+                    scale = np.concatenate([np.full(Btr[n].shape[1], 1 / np.sqrt(pf) if n in CLINBLK else 1.0) for n in names])
+                    Z = lambda M, mu=mu, sd=sd, scale=scale: (((M - mu) / sd).clip(-6, 6) * scale).astype(np.float32)
+                    b = fit_ridge(Z(X), tc, ec, sc0, lam)
+                    risk[c] = Z(np.concatenate([Bte[c][n] for n in names], 1)) @ b; info[c] = dict(lam=lam, clin_pf=pf)
             outv = {c: dict(test_idx=folds[c][f][1].tolist(), risk=np.asarray(risk[c], float).tolist(),
                             cindex=cindex(Dte[c]["time"], risk[c], Dte[c]["event"].astype(bool))) for c in P.TARGETS}
             d = ROOT / m; d.mkdir(parents=True, exist_ok=True)

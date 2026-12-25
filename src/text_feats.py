@@ -22,6 +22,7 @@ R1_NAMES = ["grade", "lvi", "pni", "margin_pos", "nodes_pos", "nodes_ratio", "si
 
 @lru_cache(maxsize=1)
 def load_reports(path="../data/reports/TCGA_Reports.csv"):
+    path = os.environ.get("REPORTS_CSV", path)   # rev30: placeholder reports for no-report models (see bench_linear.py)
     d = pd.read_csv(path)
     d["pid"] = d["patient_filename"].str[:12]
     d["text"] = d["text"].fillna("").map(lambda s: LEAK.sub(" ", s))
