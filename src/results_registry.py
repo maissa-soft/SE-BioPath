@@ -13,6 +13,7 @@ Usage (from src/):  python results_registry.py build ; python results_registry.p
 Conventions: C = mean over outer folds, then over the 12 cohorts; Delta = with element - without element;
 all intervals are 95% percentile bootstrap intervals; verdict from the 90% interval against +/-0.01 C.
 """
+import os
 import json
 import sys
 from pathlib import Path
@@ -24,7 +25,7 @@ from lifelines.utils import concordance_index
 R = Path("../results")
 REP = R / "report"
 MASTER = REP / "results_master.csv"
-TEX = Path("/home/claude/w/tex/generated")
+TEX = Path(os.environ.get("ARTICLE_DIR", "../article")) / "generated"
 COH = ["BRCA", "UCEC", "CESC", "OV", "HNSC", "LUSC", "SKCM", "BLCA", "LUAD", "STAD", "LIHC", "COADREAD"]
 
 # ------------------------------------------------------------------ per-cohort C sources (OOF risks)

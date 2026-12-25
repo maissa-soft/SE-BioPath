@@ -1,5 +1,5 @@
 """Macros for the revision-20 analyses (rule-consistent selection, alternative metrics, re-specified clinical Cox,
-clinical-only pooling) -> /home/claude/w/tex/generated/numbers_rev20.tex"""
+clinical-only pooling) -> ../article/generated/numbers_rev20.tex"""
 import pandas as pd, numpy as np
 R = "../results/report/"
 def f3(x, s=False):
@@ -31,7 +31,7 @@ c = pd.read_csv(R + "rev17_contrasts.csv").set_index("key")
 if "R17.Pool12linClin-PerCohortLinClin" in c.index:
     q = c.loc["R17.Pool12linClin-PerCohortLinClin"]; mac("dPoolClin", f3(q.value, True)); mac("ciPoolClin", ci(q.lo95, q.hi95))
     mac("CPoolClinTwelve", f3(c.loc["R17.C.Pool12linClin", "value"])); mac("CPerCohortClin", f3(c.loc["R17.C.PerCohortLinClin", "value"]))
-open("/home/claude/w/tex/generated/numbers_rev20.tex", "w").write("\n".join(M) + "\n"); print("\n".join(M))
+open("../article/generated/numbers_rev20.tex", "w").write("\n".join(M) + "\n"); print("\n".join(M))
 
 # ---- revision 26: input rule over four seeds, published pooled architectures
 import os
@@ -54,4 +54,4 @@ if os.path.exists(R + "published_seeds.csv"):
         for lab, s in [(f"{nm} vs ridge without alterations", "NoaltSeeds"), (f"{nm} vs ridge with the four modalities", "RidgeSeeds"), (f"Network vs {nm}", "NetSeeds")]:
             if lab in q.index:
                 x = q.loc[lab]; mac(f"d{n}{s}", f3(x["diff"], True)); mac(f"ci{n}{s}", ci(x.lo95, x.hi95)); mac(f"p{n}{s}", fp(x.p)); mac(f"J{n}{s}", int(x.J))
-open("/home/claude/w/tex/generated/numbers_rev20.tex", "w").write("\n".join(M) + "\n")
+open("../article/generated/numbers_rev20.tex", "w").write("\n".join(M) + "\n")

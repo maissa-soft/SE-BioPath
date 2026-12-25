@@ -1,9 +1,10 @@
 """LaTeX tables for the revision: pooled baselines (per cohort) and equivalence tests (TOST)."""
+import os
 import json
 from pathlib import Path
 import numpy as np, pandas as pd
 
-R = Path("../results"); OUT = Path("/home/claude/article/tab_review.tex")
+R = Path("../results"); OUT = Path(os.environ.get("ARTICLE_DIR", "../article")) / "tab_review.tex"
 C = ["BRCA", "UCEC", "CESC", "OV", "HNSC", "LUSC", "SKCM", "BLCA", "LUAD", "STAD", "LIHC", "COADREAD"]
 import review_stats as S
 

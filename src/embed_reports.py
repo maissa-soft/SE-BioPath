@@ -6,11 +6,12 @@ every chunk is embedded by masked mean pooling. Outputs (no label is used anywhe
   data/reports/lm_chunks.npz : pid, chunk index, 768-d chunk embeddings   (bag used by SurvPath / MCAT)
   data/reports/lm_mean.parquet : patient-level mean of chunk embeddings  (R3, reduced by PCA inside each fold)
 """
+import os
 import time, numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModel
 from text_feats import load_reports
 
-MODEL, MAX_LEN, MAX_CHUNKS, BS = "/home/claude/models/pubmedbert", 510, 3, 16
+MODEL, MAX_LEN, MAX_CHUNKS, BS = os.environ.get("PUBMEDBERT_DIR", "../models/pubmedbert"), 510, 3, 16
 torch.set_num_threads(2)
 tok = AutoTokenizer.from_pretrained(MODEL)
 model = AutoModel.from_pretrained(MODEL).eval()
