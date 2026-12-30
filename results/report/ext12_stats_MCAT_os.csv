@@ -1,0 +1,97 @@
+cohort,proposed,baseline,delta,p_nb,ci_lo,ci_hi,p_holm
+BRCA,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.1900,0.0063,-0.2654,-0.1154,0.0438
+BRCA,SE-BioPath MCAT,CoxPH clinical,-0.1750,0.0095,-0.2480,-0.0997,0.0569
+BRCA,SE-BioPath MCAT,CoxNet multimodal,-0.1701,0.0019,-0.2425,-0.0837,0.0152
+BRCA,SE-BioPath MCAT,SE-BioPath reference,-0.1348,0.0208,-0.2207,-0.0447,0.1039
+BRCA,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),-0.0617,0.1984,-0.1095,-0.0174,0.5951
+BRCA,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0468,0.2516,-0.0848,-0.0092,0.5951
+BRCA,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0418,0.1141,-0.0805,-0.0041,0.4566
+BRCA,Ensemble MCAT + CoxNet,SE-BioPath reference,-0.0065,0.8580,-0.0728,0.0584,0.8580
+UCEC,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.1429,0.0405,-0.2150,-0.0691,0.2212
+UCEC,SE-BioPath MCAT,CoxPH clinical,-0.1308,0.0215,-0.2136,-0.0523,0.1721
+UCEC,SE-BioPath MCAT,CoxNet multimodal,-0.1302,0.0309,-0.2092,-0.0479,0.2160
+UCEC,SE-BioPath MCAT,SE-BioPath reference,-0.1039,0.0369,-0.1859,-0.0228,0.2212
+UCEC,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),-0.0257,0.3352,-0.0681,0.0194,1.0000
+UCEC,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0136,0.3543,-0.0598,0.0300,1.0000
+UCEC,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0129,0.4662,-0.0544,0.0339,1.0000
+UCEC,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0134,0.6662,-0.0460,0.0718,1.0000
+CESC,SE-BioPath MCAT,CoxPH age+stage(+grade),0.1196,0.1354,0.0023,0.2267,0.6770
+CESC,SE-BioPath MCAT,CoxPH clinical,0.1125,0.0899,0.0037,0.2219,0.5397
+CESC,SE-BioPath MCAT,CoxNet multimodal,-0.0297,0.5424,-0.1114,0.0509,1.0000
+CESC,SE-BioPath MCAT,SE-BioPath reference,-0.0276,0.7301,-0.1155,0.0580,1.0000
+CESC,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.1609,0.0637,0.0620,0.2519,0.4882
+CESC,Ensemble MCAT + CoxNet,CoxPH clinical,0.1538,0.0610,0.0537,0.2452,0.4882
+CESC,Ensemble MCAT + CoxNet,CoxNet multimodal,0.0116,0.6389,-0.0332,0.0555,1.0000
+CESC,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0137,0.8592,-0.0784,0.1009,1.0000
+OV,SE-BioPath MCAT,CoxPH age+stage(+grade),0.0132,0.8391,-0.0762,0.0923,1.0000
+OV,SE-BioPath MCAT,CoxPH clinical,0.0116,0.8662,-0.0648,0.1106,1.0000
+OV,SE-BioPath MCAT,CoxNet multimodal,-0.0294,0.5824,-0.1030,0.0435,1.0000
+OV,SE-BioPath MCAT,SE-BioPath reference,0.0586,0.3817,-0.0315,0.1462,1.0000
+OV,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0595,0.2606,-0.0168,0.1341,1.0000
+OV,Ensemble MCAT + CoxNet,CoxPH clinical,0.0579,0.2717,-0.0140,0.1269,1.0000
+OV,Ensemble MCAT + CoxNet,CoxNet multimodal,0.0169,0.6121,-0.0330,0.0640,1.0000
+OV,Ensemble MCAT + CoxNet,SE-BioPath reference,0.1050,0.2779,0.0155,0.1972,1.0000
+HNSC,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0464,0.1074,-0.1145,0.0123,0.5370
+HNSC,SE-BioPath MCAT,CoxPH clinical,-0.1063,0.0184,-0.1679,-0.0503,0.1475
+HNSC,SE-BioPath MCAT,CoxNet multimodal,-0.1170,0.0187,-0.1765,-0.0564,0.1475
+HNSC,SE-BioPath MCAT,SE-BioPath reference,-0.1095,0.0339,-0.1637,-0.0527,0.2031
+HNSC,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0369,0.1079,-0.0079,0.0870,0.5370
+HNSC,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0230,0.2541,-0.0652,0.0169,0.5370
+HNSC,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0336,0.1110,-0.0637,-0.0040,0.5370
+HNSC,Ensemble MCAT + CoxNet,SE-BioPath reference,-0.0261,0.3846,-0.0695,0.0191,0.5370
+LUSC,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0621,0.4372,-0.1366,0.0042,1.0000
+LUSC,SE-BioPath MCAT,CoxPH clinical,-0.0748,0.4095,-0.1420,0.0010,1.0000
+LUSC,SE-BioPath MCAT,CoxNet multimodal,-0.0252,0.7708,-0.0974,0.0520,1.0000
+LUSC,SE-BioPath MCAT,SE-BioPath reference,-0.0908,0.2564,-0.1500,-0.0320,1.0000
+LUSC,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),-0.0445,0.4506,-0.0934,0.0023,1.0000
+LUSC,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0573,0.4746,-0.1060,-0.0079,1.0000
+LUSC,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0076,0.8498,-0.0487,0.0337,1.0000
+LUSC,Ensemble MCAT + CoxNet,SE-BioPath reference,-0.0733,0.0567,-0.1269,-0.0085,0.4537
+SKCM,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0694,0.0278,-0.1340,0.0026,0.1948
+SKCM,SE-BioPath MCAT,CoxPH clinical,-0.0710,0.0436,-0.1303,-0.0074,0.2614
+SKCM,SE-BioPath MCAT,CoxNet multimodal,-0.0952,0.0165,-0.1472,-0.0468,0.1321
+SKCM,SE-BioPath MCAT,SE-BioPath reference,-0.0141,0.6915,-0.0738,0.0410,1.0000
+SKCM,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0005,0.9770,-0.0579,0.0560,1.0000
+SKCM,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0011,0.9531,-0.0495,0.0502,1.0000
+SKCM,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0252,0.2101,-0.0571,0.0045,0.9609
+SKCM,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0559,0.1922,-0.0058,0.1066,0.9609
+BLCA,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0133,0.7321,-0.0765,0.0487,1.0000
+BLCA,SE-BioPath MCAT,CoxPH clinical,-0.0197,0.6074,-0.0892,0.0333,1.0000
+BLCA,SE-BioPath MCAT,CoxNet multimodal,-0.0319,0.4552,-0.0887,0.0201,1.0000
+BLCA,SE-BioPath MCAT,SE-BioPath reference,-0.0245,0.7474,-0.0837,0.0321,1.0000
+BLCA,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0261,0.4356,-0.0150,0.0649,1.0000
+BLCA,Ensemble MCAT + CoxNet,CoxPH clinical,0.0197,0.4657,-0.0217,0.0590,1.0000
+BLCA,Ensemble MCAT + CoxNet,CoxNet multimodal,0.0075,0.6611,-0.0202,0.0344,1.0000
+BLCA,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0149,0.7813,-0.0346,0.0683,1.0000
+LUAD,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0509,0.2893,-0.1132,0.0120,1.0000
+LUAD,SE-BioPath MCAT,CoxPH clinical,-0.0300,0.4155,-0.0848,0.0271,1.0000
+LUAD,SE-BioPath MCAT,CoxNet multimodal,-0.0545,0.0960,-0.1086,0.0013,0.7679
+LUAD,SE-BioPath MCAT,SE-BioPath reference,-0.0341,0.4567,-0.0961,0.0238,1.0000
+LUAD,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0053,0.8849,-0.0362,0.0483,1.0000
+LUAD,Ensemble MCAT + CoxNet,CoxPH clinical,0.0263,0.3723,-0.0130,0.0642,1.0000
+LUAD,Ensemble MCAT + CoxNet,CoxNet multimodal,0.0017,0.9291,-0.0237,0.0300,1.0000
+LUAD,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0222,0.5835,-0.0245,0.0706,1.0000
+STAD,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0963,0.0269,-0.1585,-0.0238,0.2153
+STAD,SE-BioPath MCAT,CoxPH clinical,-0.0975,0.0927,-0.1699,-0.0224,0.6216
+STAD,SE-BioPath MCAT,CoxNet multimodal,-0.0846,0.1846,-0.1551,-0.0070,0.9228
+STAD,SE-BioPath MCAT,SE-BioPath reference,-0.0873,0.0888,-0.1523,-0.0202,0.6216
+STAD,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),-0.0240,0.2286,-0.0650,0.0220,0.9228
+STAD,Ensemble MCAT + CoxNet,CoxPH clinical,-0.0253,0.3825,-0.0663,0.0217,0.9228
+STAD,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0124,0.6808,-0.0517,0.0247,0.9228
+STAD,Ensemble MCAT + CoxNet,SE-BioPath reference,-0.0150,0.2213,-0.0771,0.0473,0.9228
+LIHC,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0216,0.7027,-0.1017,0.0677,1.0000
+LIHC,SE-BioPath MCAT,CoxPH clinical,-0.0279,0.6543,-0.1089,0.0430,1.0000
+LIHC,SE-BioPath MCAT,CoxNet multimodal,-0.0649,0.3748,-0.1269,-0.0027,1.0000
+LIHC,SE-BioPath MCAT,SE-BioPath reference,-0.1040,0.3144,-0.1679,-0.0394,1.0000
+LIHC,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0368,0.3430,-0.0305,0.1004,1.0000
+LIHC,Ensemble MCAT + CoxNet,CoxPH clinical,0.0305,0.4957,-0.0269,0.0810,1.0000
+LIHC,Ensemble MCAT + CoxNet,CoxNet multimodal,-0.0065,0.8969,-0.0465,0.0297,1.0000
+LIHC,Ensemble MCAT + CoxNet,SE-BioPath reference,-0.0456,0.5800,-0.1070,0.0096,1.0000
+COADREAD,SE-BioPath MCAT,CoxPH age+stage(+grade),-0.0668,0.4615,-0.1528,0.0188,1.0000
+COADREAD,SE-BioPath MCAT,CoxPH clinical,-0.0808,0.3457,-0.1610,0.0035,1.0000
+COADREAD,SE-BioPath MCAT,CoxNet multimodal,-0.0889,0.3032,-0.1750,-0.0059,1.0000
+COADREAD,SE-BioPath MCAT,SE-BioPath reference,-0.0528,0.4126,-0.1229,0.0352,1.0000
+COADREAD,Ensemble MCAT + CoxNet,CoxPH age+stage(+grade),0.0258,0.6426,-0.0301,0.0851,1.0000
+COADREAD,Ensemble MCAT + CoxNet,CoxPH clinical,0.0117,0.8020,-0.0365,0.0622,1.0000
+COADREAD,Ensemble MCAT + CoxNet,CoxNet multimodal,0.0037,0.9356,-0.0405,0.0477,1.0000
+COADREAD,Ensemble MCAT + CoxNet,SE-BioPath reference,0.0397,0.4252,-0.0290,0.1075,1.0000

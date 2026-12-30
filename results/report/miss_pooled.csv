@@ -1,0 +1,16 @@
+a,b,metric,delta,lo,hi,p
+M2,M1,C_within,0.0007,-0.0029,0.0040,0.7000
+M2,M1,C_global,-0.0003,-0.0032,0.0035,0.8600
+M1,M0,C_complete,-0.0013,-0.0062,0.0039,0.7900
+M2,M0,C_complete,-0.0012,-0.0056,0.0033,0.6700
+M3,M2,C_within,-0.0018,-0.0054,0.0019,0.3700
+M3,M0,C_complete,-0.0024,-0.0074,0.0036,0.4600
+M1,CoxPH age+stage(+grade),C_within,0.0330,0.0214,0.0444,0.0000
+M1,CoxPH clinical,C_within,0.0285,0.0148,0.0397,0.0000
+M1,CoxNet multimodal,C_within,0.0154,0.0053,0.0275,0.0100
+M2,CoxPH age+stage(+grade),C_within,0.0338,0.0210,0.0439,0.0000
+M2,CoxPH clinical,C_within,0.0292,0.0192,0.0406,0.0000
+M2,CoxNet multimodal,C_within,0.0162,0.0062,0.0278,0.0000
+M3,CoxPH age+stage(+grade),C_within,0.0320,0.0218,0.0421,0.0000
+M3,CoxPH clinical,C_within,0.0274,0.0171,0.0423,0.0000
+M3,CoxNet multimodal,C_within,0.0144,0.0028,0.0260,0.0300

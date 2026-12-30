@@ -1,0 +1,17 @@
+endpoint,model,C,C_ERpos,C_ERneg,uno_C_10y,AUC_5y,AUC_10y,LR_chi2,LR_p,HR_per_SD,HR_lo,HR_hi
+OS,CoxPH clinical (core),0.6554,0.6666,0.6156,0.6575,0.691,0.6945,,,,,
+OS,CoxNet multimodal,0.6551,0.6649,0.6216,0.6574,0.693,0.694,,,,,
+OS,Ensemble 4-cohort joint + CoxNet,0.6657,0.6682,0.6361,0.6703,0.7276,0.7035,,,,,
+OS,SE-BioPath 12-cohort V2,0.6789,0.6786,0.655,0.6862,0.7543,0.7147,,,,,
+OS,Ensemble V2 + CoxNet,0.6756,0.6801,0.6431,0.6808,0.7348,0.716,,,,,
+OS,Clinical + V2 (Cox on both scores),0.6765,0.6808,0.646,0.6816,0.7349,0.7163,,,,,
+OS,LRT clinical + SE-BioPath 12-cohort V2,,,,,,,40.11,2.4e-10,1.376,1.247,1.518
+OS,LRT clinical + CoxNet multimodal,,,,,,,7.088,0.00776,1.348,1.074,1.691
+DSS,CoxPH clinical (core),0.668,0.6522,0.6152,0.6663,0.7317,0.6874,,,,,
+DSS,CoxNet multimodal,0.6774,0.6576,0.6423,0.6744,0.7422,0.6873,,,,,
+DSS,Ensemble 4-cohort joint + CoxNet,0.6951,0.6755,0.6548,0.6904,0.7731,0.7076,,,,,
+DSS,SE-BioPath 12-cohort V2,0.7125,0.7058,0.6522,0.7096,0.7861,0.7339,,,,,
+DSS,Ensemble V2 + CoxNet,0.705,0.6932,0.6523,0.702,0.7769,0.7217,,,,,
+DSS,Clinical + V2 (Cox on both scores),0.7126,0.7062,0.6514,0.7097,0.7861,0.7341,,,,,
+DSS,LRT clinical + SE-BioPath 12-cohort V2,,,,,,,99.37,2.09e-23,1.989,1.736,2.278
+DSS,LRT clinical + CoxNet multimodal,,,,,,,6.493,0.01083,1.374,1.076,1.754

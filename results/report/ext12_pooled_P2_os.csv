@@ -1,0 +1,11 @@
+proposed,baseline,mean_delta,ci_lo,ci_hi,p_boot,cohorts_ge
+SE-BioPath P2,CoxPH age+stage(+grade),0.0391,0.0285,0.0516,0.0000,10
+SE-BioPath P2,CoxPH clinical,0.0338,0.0217,0.0463,0.0000,11
+SE-BioPath P2,CoxNet multimodal,0.0145,0.0020,0.0261,0.0267,8
+SE-BioPath P2,SE-BioPath V2 (12 cohorts),0.0056,-0.0015,0.0121,0.1200,9
+SE-BioPath P2,best baseline per cohort,0.0066,-0.0045,0.0188,0.3333,7
+Ensemble P2 + CoxNet,CoxPH age+stage(+grade),0.0419,0.0313,0.0541,0.0000,10
+Ensemble P2 + CoxNet,CoxPH clinical,0.0367,0.0251,0.0473,0.0000,11
+Ensemble P2 + CoxNet,CoxNet multimodal,0.0174,0.0106,0.0245,0.0000,12
+Ensemble P2 + CoxNet,SE-BioPath V2 (12 cohorts),0.0085,0.0008,0.0165,0.0400,10
+Ensemble P2 + CoxNet,best baseline per cohort,0.0095,0.0024,0.0173,0.0000,9

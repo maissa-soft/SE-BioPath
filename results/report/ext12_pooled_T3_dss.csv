@@ -1,0 +1,11 @@
+proposed,baseline,mean_delta,ci_lo,ci_hi,p_boot,cohorts_ge
+SE-BioPath T3,CoxPH age+stage(+grade),0.0573,0.0422,0.0742,0.0000,11
+SE-BioPath T3,CoxPH clinical,0.0471,0.0318,0.0610,0.0000,12
+SE-BioPath T3,CoxNet multimodal,0.0340,0.0198,0.0514,0.0000,9
+SE-BioPath T3,SE-BioPath reference,0.0163,0.0053,0.0266,0.0000,10
+SE-BioPath T3,best baseline per cohort,0.0227,0.0078,0.0358,0.0067,8
+Ensemble T3 + CoxNet,CoxPH age+stage(+grade),0.0582,0.0440,0.0731,0.0000,12
+Ensemble T3 + CoxNet,CoxPH clinical,0.0480,0.0345,0.0603,0.0000,11
+Ensemble T3 + CoxNet,CoxNet multimodal,0.0349,0.0254,0.0448,0.0000,12
+Ensemble T3 + CoxNet,SE-BioPath reference,0.0171,0.0054,0.0278,0.0067,11
+Ensemble T3 + CoxNet,best baseline per cohort,0.0235,0.0130,0.0344,0.0000,11
